@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { createClient } from "../lib/supabase";
-import { HomeAppDemo } from "@/components/home-app-demo";
+import { HomeHero } from "@/components/home-hero";
 import { PageCta } from "@/components/page-cta";
 
 export const metadata: Metadata = {
@@ -32,41 +32,7 @@ export default async function Home() {
   return (
     <div className="hm">
       {/* ============ HERO ============ */}
-      <section className="hm-wrap hm-hero">
-        <a href="/pricing" className="hfx-pill">
-          <span className="hfx-tag">
-            <span className="hfx-long">Founding Member</span>
-            <span className="hfx-short">Founding</span>
-          </span>
-          <span className="hfx-long">Pay once, keep Pro for life. $99, limited to 500</span>
-          <span className="hfx-short">$99 once, Pro for life</span>
-          <span className="hfx-arrow" aria-hidden="true">→</span>
-        </a>
-        <h1 className="display">
-          <span className="hfx-d1">
-            Two docs. One screen.
-            <br />
-          </span>
-          <span className="hfx-d2">One to write. One to think.</span>
-          <span className="hfx-m">
-            Two docs.
-            <br />
-            <span>One screen.</span>
-          </span>
-        </h1>
-        <div className="hm-hero-cta">
-          <div className="hm-btns">
-            <a href="https://app.two.so/signup" className="hm-btn solid">Start writing free</a>
-            <a href="https://app.two.so/signup?plan=founding" className="hm-btn hfx-ind">Get lifetime Pro, $99</a>
-          </div>
-          <p className="hm-fine">Free for 30 docs. No AI, nothing to set up.</p>
-        </div>
-      </section>
-
-      {/* ============ CLICKABLE APP ============ */}
-      <section className="hm-wrap hm-demo-wrap">
-        <HomeAppDemo />
-      </section>
+      <HomeHero />
 
       <div className="hm-wrap hm-facts">
         <div><span className="k">Platforms</span><span className="v">Web, installable on Mac &amp; iPad</span></div>
