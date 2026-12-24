@@ -18,7 +18,7 @@ export function Footer() {
               <a href="/solutions">Solutions</a>
               <a href="/pricing">Pricing</a>
               <a href="/roadmap">Roadmap</a>
-              <a href="https://www.sorano.space/two-docs/changelog" target="_blank" rel="noopener noreferrer">
+              <a href="https://point7.be/roadmap/two-docs/changelog" target="_blank" rel="noopener noreferrer">
                 Changelog
               </a>
               <a href="/demo" className="footer-demo-link">Try the demo</a>

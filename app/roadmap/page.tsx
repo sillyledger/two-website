@@ -139,7 +139,7 @@ export default function Roadmap() {
         <div className="rmh-intro">
           <p>A live look at what&apos;s deployed, what&apos;s in progress, and what&apos;s coming next.</p>
           <div className="rmh-links">
-            <a href="https://www.sorano.space/two-docs/changelog" target="_blank" rel="noopener noreferrer">
+            <a href="https://point7.be/roadmap/two-docs/changelog" target="_blank" rel="noopener noreferrer">
               Read the changelog ↗
             </a>
             <a href="/contact">Suggest a feature →</a>
