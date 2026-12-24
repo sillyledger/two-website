@@ -32,7 +32,7 @@ const IN_PROGRESS: Card[] = [
 ];
 
 const SOON: Card[] = [
-  { t: "Native Mac app", d: "Built and tested. It launches soon as a direct download.", link: { label: "Details ↑", href: "#mac" }, launching: true },
+  { t: "Native Mac app", d: "Built and tested. It launches in January 2027 as a direct download.", link: { label: "Details ↑", href: "#mac" }, launching: true },
   { t: "Password-protected folders", d: "Lock sensitive folders behind a password for an extra layer of privacy." },
   { t: "Doc panel improvements", d: "Refinements to the slide-in side panel: smoother open and close, better use of space." },
 ];
@@ -44,7 +44,7 @@ const HORIZON: Card[] = [
 type MacStatus = "done" | "progress" | "next";
 type MacMilestone = { t: string; d: string; s: MacStatus; i: string[] };
 
-const MAC_UPDATED = "Nov 11, 2026";
+const MAC_UPDATED = "Dec 24, 2026";
 
 const MAC: MacMilestone[] = [
   { t: "Sign in and sync", s: "done", d: "Log in with your TWO account. Everything you wrote on the web is already there.", i: ["Email and password login", "Password reset", "Synced with the web app", "Log out"] },
@@ -58,15 +58,15 @@ const MAC: MacMilestone[] = [
   { t: "Doc details and testing", s: "done", d: "The last doc page features, then testing and the beta.", i: ["Labels and comments", "Version history", "Public links and live sync", "Testing and fine-tuning"] },
 ];
 
-const IPAD_UPDATED = "Nov 11, 2026";
+const IPAD_UPDATED = "Dec 24, 2026";
 
 const IPAD: MacMilestone[] = [
-  { t: "Shared engine and editor", s: "progress", d: "The same native engine and editor rules as the Mac app, shaped for touch and the iPad screen.", i: ["Sign in and sync", "Native editor on iPad", "Layouts for portrait and landscape"] },
-  { t: "Home and navigation", s: "next", d: "The sidebar, your recent docs and quick search, sized for touch.", i: [] },
-  { t: "Tabs and Split View", s: "next", d: "Two docs side by side on the iPad screen.", i: [] },
-  { t: "Folders, Library and Notes", s: "next", d: "Nested folders, pinned favorites and quick notes.", i: [] },
-  { t: "Planner, Activity and Settings", s: "next", d: "Tasks tied to your docs, a feed of what changed, and your account.", i: [] },
-  { t: "Testing and beta", s: "next", d: "Testing on real devices, then a public beta.", i: [] },
+  { t: "Shared engine and editor", s: "done", d: "The same native engine and editor rules as the Mac app, shaped for touch and the iPad screen.", i: ["Sign in and sync", "Native editor on iPad", "Layouts for portrait and landscape"] },
+  { t: "Home and navigation", s: "done", d: "The sidebar, your recent docs and quick search, sized for touch.", i: [] },
+  { t: "Tabs and Split View", s: "done", d: "Two docs side by side on the iPad screen.", i: [] },
+  { t: "Folders, Library and Notes", s: "done", d: "Nested folders, pinned favorites and quick notes.", i: [] },
+  { t: "Planner, Activity and Settings", s: "done", d: "Tasks tied to your docs, a feed of what changed, and your account.", i: [] },
+  { t: "Testing and beta", s: "progress", d: "Testing on real devices, then a public beta.", i: [] },
 ];
 
 const PREV_ITEMS = [
@@ -175,14 +175,14 @@ export default function Roadmap() {
         <div className="rma-left">
           <span className="rma-pill">
             <span className="rma-pill-dot" aria-hidden="true" />
-            Launching soon
+            Launching January 2027
           </span>
           <h2 className="display rma-h" id="rma-h">
             The Mac app
             <br />
             is ready.
           </h2>
-          <p className="rma-lede">Every milestone is built and tested. We are wrapping up the release, and it launches soon as a direct download.</p>
+          <p className="rma-lede">Every milestone is built and tested. We are wrapping up the release, and it launches in January 2027 as a direct download.</p>
           <p className="rma-upd">Updated {MAC_UPDATED}</p>
         </div>
         <div className="rma-right">
@@ -318,7 +318,7 @@ export default function Roadmap() {
               <p className="t">{c.t}</p>
               <p className="d">{c.d}</p>
               {c.launching ? (
-                <span className="rm-badge launch">Launching soon</span>
+                <span className="rm-badge launch">Launching January 2027</span>
               ) : (
                 <span className="rm-badge soon">Planned</span>
               )}
