@@ -34,8 +34,8 @@ export default async function Home() {
       {/* ============ TOOLKIT ============ */}
       <section className="hm-wrap hk-section">
         <div className="hk-top">
-          <h2 className="display">Quietly there when you need it.</h2>
-          <p>Small tools that stay out of the way until you reach for them. All of them are on the Free plan.</p>
+          <h2 className="display">Also included in TWO</h2>
+          <p>All of these are on the Free plan.</p>
         </div>
         <dl className="hk-tools">
           <div>
@@ -59,7 +59,7 @@ export default async function Home() {
           </div>
           <div>
             <dt>Version history</dt>
-            <dd>Go back to how it read before you changed it.</dd>
+            <dd>See earlier versions of a doc and restore one.</dd>
             <dd className="hk-bit" aria-hidden="true"><span className="hk-line"><i /><i /><i className="on" /><i /></span></dd>
           </div>
           <div>
@@ -69,7 +69,7 @@ export default async function Home() {
           </div>
           <div>
             <dt>Export</dt>
-            <dd>Take your writing with you, any time.</dd>
+            <dd>Save a doc as PDF or Markdown.</dd>
             <dd className="hk-bit" aria-hidden="true"><span className="hk-tag">PDF</span><span className="hk-tag">Markdown</span><span className="hk-tag">Copy</span></dd>
           </div>
           <div>
