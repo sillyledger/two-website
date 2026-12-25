@@ -4753,3 +4753,62 @@ h1.display span, h2.display span, .pcta-title span, .fh-share p span, .six-h spa
   .hk-posts b { font-size: 18px; }
   .hk-section.hk-end h2 { font-size: min(33px, 8.4vw); }
 }
+
+/* ============ PRICING PAGE (pc-) ============ */
+.pc-hero { padding-top: 84px; text-align: center; }
+.pc-hero h1 { font-size: 80px; line-height: 1.02; letter-spacing: -0.025em; color: var(--text-primary); margin: 0; }
+.pc-plans { margin-top: 64px; }
+.pc-head { display: flex; align-items: center; justify-content: space-between; align-self: stretch; height: 25px; }
+.pc-toggle { display: flex; padding: 3px; border: 1px solid var(--border); border-radius: 999px; }
+.pc-toggle button { all: unset; padding: 5px 12px; border-radius: 999px; font-size: 13.5px; line-height: 1.4; color: #c4c4c4; cursor: pointer; }
+.pc-toggle button.on { background: var(--bg-tertiary); color: var(--text-primary); }
+.pc-toggle button:focus-visible { outline: 2px solid var(--indigo); }
+.pc-team { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 2fr; align-items: center; padding: 26px 0; border-top: 1px solid var(--border); }
+.pc-team h3 { font-family: 'DM Sans', sans-serif; font-size: 18px; line-height: 1.4; font-weight: 600; letter-spacing: 0; color: var(--text-primary); margin: 0; padding-left: 40px; }
+.pc-team p { font-size: 16px; line-height: 1.55; color: #c4c4c4; margin: 0; padding: 0 170px 0 40px; }
+.pc-team span { position: absolute; right: 40px; font-size: 16px; color: var(--text-primary); }
+
+.pc-table { width: 100%; margin-top: 48px; border-collapse: collapse; table-layout: fixed; text-align: left; font-size: 16px; line-height: 1.5; }
+.pc-table tr > :first-child { width: 29.4%; }
+.pc-table th, .pc-table td { padding: 19px 24px 19px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+.pc-table th { font-weight: 500; color: var(--text-primary); }
+.pc-table thead th { font-weight: 600; }
+.pc-table td { color: #c4c4c4; }
+.pc-all { display: flex; margin-top: 40px; }
+.pc-all h3 { flex: 0 0 29.4%; font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.6; font-weight: 500; letter-spacing: 0; color: var(--text-primary); margin: 0; }
+.pc-all p { font-size: 16px; line-height: 1.6; color: #c4c4c4; max-width: 40em; margin: 0; }
+
+.pc-faq { margin: 48px 0 0; border-bottom: 1px solid var(--border); }
+.pc-faq > div { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; padding: 24px 0; border-top: 1px solid var(--border); }
+.pc-faq dt { font-size: 18px; line-height: 1.5; font-weight: 500; color: var(--text-primary); }
+.pc-faq dd { font-size: 16px; line-height: 1.65; color: #c4c4c4; margin: 0; }
+
+@media (max-width: 1000px) {
+  .pc-hero { padding-top: 64px; }
+  .pc-hero h1 { font-size: 62px; }
+  .pc-toggle button { padding: 4px 9px; font-size: 12.5px; }
+  .pc-team h3, .pc-team p { padding-left: 24px; }
+  .pc-team span { right: 24px; }
+}
+
+@media (max-width: 760px) {
+  .pc-hero { padding-top: 48px; }
+  .pc-hero h1 { font-size: 46px; }
+  .pc-plans { margin-top: 44px; }
+  .pc-toggle button { padding: 5px 12px; font-size: 13.5px; }
+  .pc-team { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 24px; }
+  .pc-team h3, .pc-team p { padding: 0; }
+  .pc-team span { top: 25px; }
+  .pc-table { display: block; margin-top: 32px; font-size: 15px; }
+  .pc-table thead { display: none; }
+  .pc-table tbody { display: block; }
+  .pc-table tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 14px; padding: 18px 0; border-top: 1px solid var(--border); }
+  .pc-table tbody tr:last-child { border-bottom: 1px solid var(--border); }
+  .pc-table tbody th, .pc-table tbody td { padding: 0; border: 0; }
+  .pc-table tbody tr > :first-child { grid-column: 1 / -1; width: auto; font-size: 17px; }
+  .pc-table tbody td::before { content: attr(data-plan); display: block; font-size: 13.5px; color: var(--text-muted); }
+  .pc-all { flex-direction: column; gap: 6px; }
+  .pc-all h3 { flex: none; }
+  .pc-faq { margin-top: 32px; }
+  .pc-faq > div { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 20px 0; }
+}

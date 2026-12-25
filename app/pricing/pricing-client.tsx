@@ -1,271 +1,160 @@
 "use client";
 
-import { Fragment, useState } from "react";
-import Link from "next/link";
-import { PageCta } from "@/components/page-cta";
+import { useState } from "react";
 
-const SIGNUP_PRO = "https://app.two.so/signup?plan=pro";
-const SIGNUP_FOUNDING = "https://app.two.so/signup?plan=founding";
-
-function Check({ tone = "indigo" }: { tone?: "indigo" | "clay" }) {
-  return (
-    <svg
-      width="14"
-      height="14"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke={tone === "clay" ? "#c98a5e" : "#8f89e6"}
-      strokeWidth="2.2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <polyline points="20 6 9 17 4 12" />
-    </svg>
-  );
-}
-
-type Cell = string | boolean;
-type Row = { label: string; badge?: string; cells: [Cell, Cell, Cell] };
-
-const TABLE: { cat: string; rows: Row[] }[] = [
-  {
-    cat: "Writing",
-    rows: [
-      { label: "Docs", cells: ["30", "Unlimited", "Unlimited"] },
-      { label: "Split view and tabs", cells: [true, true, true] },
-      { label: "Notes with nested categories", cells: [true, true, true] },
-      { label: "Templates", cells: [true, true, true] },
-      { label: "Export to PDF and Markdown", cells: [true, true, true] },
-    ],
-  },
-  {
-    cat: "Thinking and planning",
-    rows: [
-      { label: "Studio: Ideas and Canvas", badge: "Beta", cells: [true, true, true] },
-      { label: "Turn an idea into a doc", cells: ["Counts toward 30", true, true] },
-      { label: "Planner with tasks linked to docs", cells: [true, true, true] },
-      { label: "Library and Activity", cells: [true, true, true] },
-    ],
-  },
-  {
-    cat: "Storage and history",
-    rows: [
-      { label: "Storage", cells: ["1 GB", "10 GB", "50 GB"] },
-      { label: "Version history", cells: ["Last 3 versions", "30 days", "30 days"] },
-      { label: "Workspaces", cells: ["1", "Unlimited", "Unlimited"] },
-    ],
-  },
-  {
-    cat: "Sharing",
-    rows: [
-      { label: "Shared workspaces", cells: [false, true, true] },
-      { label: "Members per shared workspace", cells: [false, "2 invited", "Up to 10"] },
-      { label: "Priority support", cells: [false, true, true] },
-    ],
-  },
-  {
-    cat: "Billing",
-    rows: [{ label: "How you pay", cells: ["Free", "Monthly, yearly or once", "Monthly"] }],
-  },
+const TABLE: { label: string; cells: [string, string, string] }[] = [
+  { label: "Docs", cells: ["30", "Unlimited", "Unlimited"] },
+  { label: "Storage", cells: ["1 GB", "10 GB", "50 GB"] },
+  { label: "Version history", cells: ["Last 3 versions", "30 days", "30 days"] },
+  { label: "Workspaces", cells: ["1", "Unlimited", "Unlimited"] },
+  { label: "People per shared workspace", cells: ["No sharing", "You and 2 others", "Up to 10"] },
+  { label: "Priority support", cells: ["No", "Yes", "Yes"] },
 ];
 
 const FAQS = [
   {
     q: "What is Founding Member?",
-    a: "A one-time $99 payment for Pro, for life. No subscription and no renewals. It's limited to 500 founding members, and when they're gone the offer closes. Already using TWO? You can get it from Settings in the app.",
+    a: "A one-time $99 payment for Pro, for life. There is no subscription and nothing to renew. It's limited to 500 members. If you already use TWO, you can get it from Settings in the app.",
   },
   {
     q: "Does Founding Member include Team?",
-    a: "No. Founding Member is Pro for life, including sharing a workspace with 2 people. Team will be its own plan.",
+    a: "No. It includes everything in Pro, so you can share a workspace with 2 people. Team will be its own plan.",
   },
   {
-    q: "Is the free plan really free?",
-    a: "Yes. No card, no timer. Thirty docs is enough to make TWO your main writing app and decide for yourself.",
-  },
-  {
-    q: "Does TWO use AI?",
-    a: "No. There is no AI writing, summarizing or suggesting anywhere in the app, and your words are never used to train anything.",
+    q: "Is the Free plan really free?",
+    a: "Yes. You can keep up to 30 docs for as long as you like, and you don't need a card. Docs you make from Ideas count toward the 30.",
   },
   {
     q: "What happens when my trial ends?",
-    a: "You move to the Free plan automatically. Nothing is deleted. You can upgrade again at any time.",
+    a: "You move to the Free plan automatically. Nothing is deleted, and you can upgrade again at any time.",
   },
   {
     q: "Can I get a refund?",
-    a: "Founding Member can be refunded within 14 days if TWO isn't for you. If you're ever charged by mistake, email us within 14 days for a full refund.",
+    a: "You can get a refund for Founding Member within 14 days. If you're ever charged by mistake, email us within 14 days for a full refund.",
   },
   {
     q: "Do you charge per person?",
-    a: "No. Pro and Team are flat prices, and Founding Member is one payment. Inviting someone into a shared workspace never changes your bill.",
+    a: "No. Inviting someone into a shared workspace never changes your bill.",
+  },
+  {
+    q: "Does TWO use AI?",
+    a: "No. There is no AI in the app, and your words are never used to train anything.",
   },
   {
     q: "Can I use it on my Mac or iPad?",
-    a: "TWO runs in any browser and installs to your Dock or home screen like an app. Native Mac and iPad apps are on the roadmap.",
+    a: "Yes. TWO runs in any browser, and you can add it to your Dock or Home Screen. Native Mac and iPad apps are on the roadmap.",
   },
 ];
-
-function renderCell(c: Cell) {
-  if (c === true) return <span className="pp-yes" aria-label="Included">✓</span>;
-  if (c === false) return <span className="pp-no" aria-label="Not included">·</span>;
-  return c;
-}
 
 export function PricingClient() {
   const [yearly, setYearly] = useState(false);
 
   return (
-    <div className="hero-frame">
-      <section className="pp-hero">
+    <div className="hm">
+      <section className="hm-wrap pc-hero">
         <h1 className="display">Pricing</h1>
-        <p className="pp-sub">
-          Start free and stay free as long as you like. Upgrade when you need more room, or pay once and keep Pro for
-          life.
-        </p>
-        <div className="pp-toggle">
-          <button className={!yearly ? "on" : ""} onClick={() => setYearly(false)}>Monthly</button>
-          <button className={yearly ? "on" : ""} onClick={() => setYearly(true)}>Yearly</button>
-          <span className="pp-save">Save $12</span>
+        <p className="hs-sub">TWO is free for up to 30 docs. For more, pay $99 once or $6 a month.</p>
+
+        <div className="hk-plans pc-plans">
+          <div className="hk-plan">
+            <h3>Free</h3>
+            <p className="hk-amt">$0</p>
+            <p className="hk-per">forever</p>
+            <ul>
+              <li>30 docs, plus Notes</li>
+              <li>Split view and tabs</li>
+              <li>Studio, Planner and templates</li>
+              <li>1 GB storage</li>
+            </ul>
+            <a href="https://app.two.so/signup" className="hk-btn">Start free</a>
+          </div>
+          <div className="hk-plan hk-founding">
+            <h3>Founding Member</h3>
+            <p className="hk-amt">$99</p>
+            <p className="hk-per">once, Pro for life</p>
+            <ul>
+              <li>Everything in Pro, for life</li>
+              <li>One payment, no subscription</li>
+              <li>Share a workspace with 2 people</li>
+              <li>Limited to 500 members</li>
+            </ul>
+            <a href="https://app.two.so/signup?plan=founding" className="hs-btn">Get lifetime Pro</a>
+          </div>
+          <div className="hk-plan">
+            <div className="pc-head">
+              <h3>Pro</h3>
+              <div className="pc-toggle" role="group" aria-label="Billing period">
+                <button type="button" className={yearly ? undefined : "on"} aria-pressed={!yearly} onClick={() => setYearly(false)}>Monthly</button>
+                <button type="button" className={yearly ? "on" : undefined} aria-pressed={yearly} onClick={() => setYearly(true)}>Yearly</button>
+              </div>
+            </div>
+            <p className="hk-amt">{yearly ? "$5" : "$6"}</p>
+            <p className="hk-per">{yearly ? "a month, billed $60 a year" : "a month"}</p>
+            <ul>
+              <li>Unlimited docs and workspaces</li>
+              <li>Share a workspace with 2 people</li>
+              <li>10 GB storage</li>
+              <li>30 days of version history</li>
+            </ul>
+            <a href="https://app.two.so/signup?plan=pro" className="hk-btn">Try 14 days free</a>
+          </div>
+          <div className="pc-team">
+            <h3>Team</h3>
+            <p>$10 a month for up to 10 people, with 50 GB storage.</p>
+            <span>Coming soon</span>
+          </div>
         </div>
+        <p className="hk-more">You don&apos;t need a card for the trial. When it ends, you move to Free and keep all your docs.</p>
       </section>
 
-      <section className="pp-cards">
-        <div className="pp-card">
-          <div>
-            <div className="pp-card-head">
-              <p className="pp-name">Free</p>
-            </div>
-            <p className="pp-tagline">For up to 30 docs.</p>
-          </div>
-          <p className="pp-price">
-            <span className="display">$0</span>
-            <span className="pp-per">forever</span>
-          </p>
-          <a href="https://app.two.so/signup" className="pp-btn outline">Start free</a>
-          <ul className="pp-list">
-            <li><Check />30 docs, plus Notes</li>
-            <li><Check />Split view and tabs</li>
-            <li><Check />Studio, Planner and templates</li>
-            <li><Check />1 GB storage, last 3 versions</li>
-          </ul>
-        </div>
-
-        <div className="pp-card pro">
-          <div>
-            <div className="pp-card-head">
-              <p className="pp-name">Founding Member</p>
-              <span className="pp-badge pro">Pay once</span>
-            </div>
-            <p className="pp-tagline">Pay once, no subscription.</p>
-          </div>
-          <p className="pp-price">
-            <span className="display">$99</span>
-            <span className="pp-per">once, Pro for life</span>
-          </p>
-          <a href={SIGNUP_FOUNDING} className="pp-btn solid">Get lifetime Pro</a>
-          <ul className="pp-list">
-            <li><Check />Everything in Pro, for life</li>
-            <li><Check />One payment, no subscription</li>
-            <li><Check />Share a workspace with 2 people</li>
-            <li><Check />Limited to 500 founding members</li>
-          </ul>
-        </div>
-
-        <div className="pp-card">
-          <div>
-            <div className="pp-card-head">
-              <p className="pp-name">Pro</p>
-              <span className="pp-badge pfx-neutral">14 days free</span>
-            </div>
-            <p className="pp-tagline">For more than 30 docs.</p>
-          </div>
-          <p className="pp-price">
-            <span className="display">{yearly ? "$5" : "$6"}</span>
-            <span className="pp-per">{yearly ? "a month, billed $60 yearly" : "a month"}</span>
-          </p>
-          <a href={SIGNUP_PRO} className="pp-btn outline">Start free trial</a>
-          <ul className="pp-list">
-            <li><Check />Everything in Free</li>
-            <li><Check />Unlimited docs and workspaces</li>
-            <li><Check />Share a workspace, no seat fees</li>
-            <li><Check />10 GB storage, 30-day history</li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="pfx-team" aria-label="Team plan, coming soon">
-        <div className="pfx-team-l">
-          <div className="pfx-team-head">
-            <p className="pp-name">Team</p>
-            <span className="pp-badge pfx-neutral">Coming soon</span>
-          </div>
-          <p className="pp-tagline">For up to 10 people.</p>
-          <p className="pp-price pfx-team-price">
-            <span className="display">$10</span>
-            <span className="pp-per">a month, flat</span>
-          </p>
-        </div>
-        <ul className="pfx-team-list">
-          <li><Check />Everything in Pro</li>
-          <li><Check />Up to 10 members</li>
-          <li><Check />50 GB storage</li>
-          <li><Check />One bill, never per seat</li>
-        </ul>
-        <span className="pp-btn soon pfx-team-btn">Coming soon</span>
-      </section>
-
-      <p className="pp-fineprint">No credit card for the trial. When it ends, you move to Free and keep everything you wrote.</p>
-
-      <section className="pp-section">
+      <section className="hm-wrap hk-section">
         <h2 className="display">Compare plans</h2>
-        <div className="pp-table-wrap">
-          <div className="pp-table">
-            <div className="pp-tr head">
-              <span></span>
-              <span>Free</span>
-              <span className="pro">Founding and Pro</span>
-              <span>Team <span className="pp-inline-badge">Soon</span></span>
-            </div>
-            {TABLE.map((group) => (
-              <Fragment key={group.cat}>
-                <div className="pp-cat">{group.cat}</div>
-                {group.rows.map((row) => (
-                  <div className="pp-tr" key={row.label}>
-                    <span>
-                      {row.label}
-                      {row.badge && <span className="pp-inline-badge">{row.badge}</span>}
-                    </span>
-                    <span>{renderCell(row.cells[0])}</span>
-                    <span>{renderCell(row.cells[1])}</span>
-                    <span>{renderCell(row.cells[2])}</span>
-                  </div>
-                ))}
-              </Fragment>
+        <table className="pc-table">
+          <thead>
+            <tr>
+              <td />
+              <th scope="col">Free</th>
+              <th scope="col">Pro and Founding Member</th>
+              <th scope="col">Team, coming soon</th>
+            </tr>
+          </thead>
+          <tbody>
+            {TABLE.map((row) => (
+              <tr key={row.label}>
+                <th scope="row">{row.label}</th>
+                <td data-plan="Free">{row.cells[0]}</td>
+                <td data-plan="Pro">{row.cells[1]}</td>
+                <td data-plan="Team">{row.cells[2]}</td>
+              </tr>
             ))}
-          </div>
+          </tbody>
+        </table>
+        <div className="pc-all">
+          <h3>Included in every plan</h3>
+          <p>Split view, tabs, Notes, Planner, Studio (beta), Library, Activity, live sync, templates, and export to PDF and Markdown.</p>
         </div>
       </section>
 
-      <section className="pp-section">
+      <section className="hm-wrap hk-section">
         <h2 className="display">Questions about pricing</h2>
-        <div className="pp-faq">
+        <dl className="pc-faq">
           {FAQS.map((item) => (
             <div key={item.q}>
-              <h3>{item.q}</h3>
-              <p>{item.a}</p>
+              <dt>{item.q}</dt>
+              <dd>{item.a}</dd>
             </div>
           ))}
-        </div>
-        <p className="pp-help">
-          <Link href="/resources/help">More answers in the Help Center →</Link>
-        </p>
+        </dl>
+        <p className="hk-more"><a href="/resources/help" className="hs-link">Help Center</a></p>
       </section>
 
-      <PageCta
-        title="Start writing for free"
-        primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
-        note="Free to start. No card needed."
-      />
+      <section className="hm-wrap hk-section hk-center hk-end">
+        <h2 className="display">Start writing for free</h2>
+        <div className="hs-actions">
+          <a href="https://app.two.so/signup" className="hs-btn">Start free</a>
+          <a href="/demo" className="hs-link">Try the demo</a>
+        </div>
+      </section>
     </div>
   );
 }
