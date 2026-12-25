@@ -10,7 +10,6 @@ export default function ProductFeaturesPage() {
     <div className="features-frame">
       {/* ============ HERO ============ */}
       <section className="fh-hero">
-        <p className="micro">Features</p>
         <h1 className="display">Write. Think. Organize.</h1>
         <p className="fh-sub">
           Everything in TWO, grouped by what you are trying to get done. No AI, no databases, nothing to set up.
@@ -28,7 +27,6 @@ export default function ProductFeaturesPage() {
       <section id="write" className="fh-section">
         <div className="fh-head">
           <div>
-            <span className="fh-num">01 · Write</span>
             <h2 className="display">Where finished<br />thinking lives.</h2>
           </div>
           <div className="fh-head-r">
@@ -114,12 +112,11 @@ export default function ProductFeaturesPage() {
       <section id="think" className="fh-band">
         <div className="fh-head">
           <div>
-            <span className="fh-num">02 · Think <span className="fh-tag new">New · Beta</span></span>
             <h2 className="display">For the thinking<br />that isn&apos;t a doc yet.</h2>
           </div>
           <div className="fh-head-r">
             <p>Studio holds everything before a doc: a list of ideas and an open canvas to work them out. When one is ready, it becomes a doc.</p>
-            <a href="/product/features/studio">Explore Studio →</a>
+            <a href="/product/features/studio">Explore Studio → <span className="fh-tag new">Beta</span></a>
           </div>
         </div>
 
@@ -180,7 +177,6 @@ export default function ProductFeaturesPage() {
       <section id="organize" className="fh-section">
         <div className="fh-head">
           <div>
-            <span className="fh-num">03 · Organize</span>
             <h2 className="display">Find anything<br />without a system.</h2>
           </div>
           <div className="fh-head-r">
@@ -268,7 +264,6 @@ export default function ProductFeaturesPage() {
       <section id="track" className="fh-section">
         <div className="fh-head">
           <div>
-            <span className="fh-num">04 · Keep track</span>
             <h2 className="display">Nothing gets lost.</h2>
           </div>
           <div className="fh-head-r">
@@ -306,12 +301,11 @@ export default function ProductFeaturesPage() {
 
       {/* ============ 05 SHARE (one line) ============ */}
       <section id="share" className="fh-share">
-        <span className="fh-num">05 · Share <span className="fh-tag pro">Pro</span></span>
         <p className="display">
           Private first. Open a shared workspace for a client or collaborator when you need one.{" "}
           <span>Flat price, no seats.</span>
         </p>
-        <a href="/product/features/shared-workspaces">Shared workspaces →</a>
+        <a href="/product/features/shared-workspaces">Shared workspaces → <span className="fh-tag pro">Pro</span></a>
       </section>
 
       {/* ============ CTA ============ */}

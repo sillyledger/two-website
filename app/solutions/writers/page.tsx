@@ -35,7 +35,6 @@ export default function ForWritersPage() {
   return (
     <div className="features-frame">
       <section className="wrx-hero">
-        <p className="micro">For writers and bloggers</p>
         <h1 className="display">
           Write here.
           <br />
@@ -60,7 +59,6 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-pipe">
         <div>
-          <p className="micro">Your pipeline</p>
           <h2 className="display">
             From idea
             <br />
@@ -76,7 +74,6 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <p className="micro">The editor</p>
           <h2 className="display">
             Quiet tools.
             <br />
@@ -95,7 +92,6 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <p className="micro">Your voice</p>
           <h2 className="display">
             No AI.
             <br />
@@ -107,7 +103,7 @@ export default function ForWritersPage() {
             No autocomplete, no rewrite button, no summaries. Your drafts stay yours and are never used to train
             anything. It&apos;s just you and the page.
           </p>
-          <p className="micro wrx-also">Also not here</p>
+          <p className="list-label">Also not here</p>
           {NOT_HERE.map((x) => (
             <div className="wrx-no" key={x}>
               <i aria-hidden="true">×</i>
@@ -119,7 +115,6 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             For the draft.
             <br />

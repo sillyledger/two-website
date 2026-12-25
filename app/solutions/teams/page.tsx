@@ -42,7 +42,6 @@ export default function ForTeamsPage() {
   return (
     <div className="features-frame">
       <section className="tmx-hero">
-        <p className="micro">For small teams</p>
         <h1 className="display">
           A small team.
           <br />
@@ -65,7 +64,6 @@ export default function ForTeamsPage() {
 
       <section className="tmx-seats">
         <div>
-          <p className="micro">Who&apos;s in?</p>
           <h2 className="display">
             Add people.
             <br />
@@ -80,7 +78,6 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <p className="micro">In a shared workspace</p>
           <h2 className="display">
             Everything you
             <br />
@@ -99,7 +96,6 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <p className="micro">Private first</p>
           <h2 className="display">
             Your desk.
             <br />
@@ -140,7 +136,6 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             Flat price.
             <br />

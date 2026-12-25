@@ -147,7 +147,6 @@ export function SoloDemo() {
 
   return (
     <section className="slx-demo">
-      <p className="micro">One proposal, start to finish</p>
       <div className="slx-grid">
         <h2 className="display slx-h">From idea to sent.</h2>
 

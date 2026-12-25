@@ -129,7 +129,6 @@ export default function Roadmap() {
       {/* ============ HERO ============ */}
       <section className="rmh-hero">
         <div>
-          <p className="micro">Public roadmap</p>
           <h1 className="display">
             What we&apos;re
             <br />
@@ -173,10 +172,6 @@ export default function Roadmap() {
       {/* ============ MAC ANNOUNCEMENT ============ */}
       <section className="rma" id="mac" aria-labelledby="rma-h">
         <div className="rma-left">
-          <span className="rma-pill">
-            <span className="rma-pill-dot" aria-hidden="true" />
-            Launching January 2027
-          </span>
           <h2 className="display rma-h" id="rma-h">
             The Mac app
             <br />
@@ -209,10 +204,6 @@ export default function Roadmap() {
       {/* ============ iPAD BUILD ============ */}
       <section className="rmm" id="ipad" aria-labelledby="rmm-h">
         <div className="rmm-left">
-          <div className="roadmap-col-head">
-            <div className="dot progress"></div>
-            <span>Native iPad app</span>
-          </div>
           <h2 className="display rmm-h" id="rmm-h">
             Next up,
             <br />
@@ -331,7 +322,7 @@ export default function Roadmap() {
       </div>
 
       <div className="roadmap-divider"></div>
-      <p className="roadmap-prev-title">Previously deployed</p>
+      <p className="list-label">Previously deployed</p>
       <div className="roadmap-prev-grid">
         {PREV_ITEMS.map((item) => (
           <div className="roadmap-prev-item" key={item}>
@@ -342,7 +333,7 @@ export default function Roadmap() {
       </div>
 
       <div className="roadmap-divider"></div>
-      <p className="roadmap-prev-title">On the horizon</p>
+      <p className="list-label">On the horizon</p>
       {HORIZON.map((c) => (
         <div className="roadmap-horizon-card" key={c.t}>
           <p className="t">{c.t}</p>

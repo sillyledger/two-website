@@ -12,7 +12,6 @@ export default function ActivityArticle() {
       <HelpSidebar activeHref="/resources/help/collaboration/activity" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Collaboration</p>
         <h1 className="display">Activity</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

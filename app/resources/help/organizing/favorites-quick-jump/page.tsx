@@ -12,7 +12,6 @@ export default function FavoritesQuickJumpArticle() {
       <HelpSidebar activeHref="/resources/help/organizing/favorites-quick-jump" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Organizing</p>
         <h1 className="display">Favorites &amp; Quick Jump</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

@@ -12,7 +12,6 @@ export default function LinkedDocsArticle() {
       <HelpSidebar activeHref="/resources/help/docs-editor/linked-docs" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Docs &amp; Editor</p>
         <h1 className="display">Linking between docs</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

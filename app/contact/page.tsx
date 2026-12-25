@@ -15,7 +15,6 @@ export default function ContactPage() {
   return (
     <div className="features-frame">
       <section className="cx-hero">
-        <p className="micro">Contact</p>
         <h1 className="display">
           Let&apos;s talk.
           <br />
@@ -25,7 +24,6 @@ export default function ContactPage() {
 
       <section className="cx-grid">
         <div className="cx-card">
-          <p className="micro">Email us directly</p>
           <a href={`mailto:${EMAIL}`} className="display cx-email">{EMAIL}</a>
           <p className="cx-note">We typically reply within 1 business day.</p>
           <div className="cx-btns">
@@ -35,7 +33,6 @@ export default function ContactPage() {
         </div>
 
         <div className="cx-routes">
-          <p className="micro cx-routes-label">What&apos;s it about?</p>
           <a href={`mailto:${EMAIL}`} className="cx-route">
             <span className="cx-ic" style={{ color: "var(--indigo)" }}><HelpCircle size={16} /></span>
             <span className="cx-txt"><b>A question</b><span>Anything about TWO, your account or your docs.</span></span>

@@ -83,7 +83,6 @@ export function TemplatesClient() {
     <div className="features-frame">
       <section className="tq-hero">
         <div>
-          <p className="micro">Templates</p>
           <h1 className="display">
             Start faster.
             <br />

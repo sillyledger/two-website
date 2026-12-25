@@ -12,7 +12,6 @@ export default function YourFirstDocArticle() {
       <HelpSidebar activeHref="/resources/help/getting-started/your-first-doc" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Getting Started</p>
         <h1 className="display">Your first doc</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

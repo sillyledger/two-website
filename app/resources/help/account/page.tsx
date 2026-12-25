@@ -25,8 +25,6 @@ export default function AccountCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" style={{ background: "var(--indigo)" }} />
-        <p className="micro">Account</p>
         <h1 className="display">Your account, your way.</h1>
         <p>Profile, appearance, regional settings, and billing.</p>
       </section>

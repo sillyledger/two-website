@@ -40,8 +40,6 @@ export default function DocsEditorCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" style={{ background: "var(--clay)" }} />
-        <p className="micro">Docs &amp; Editor</p>
         <h1 className="display">Writing and formatting in TWO.</h1>
         <p>Everything about the editor: headers, links, code blocks, and more.</p>
       </section>

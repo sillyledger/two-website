@@ -17,10 +17,6 @@ export default function Invite() {
   return (
     <div className="features-frame">
       <section className="ifx-hero">
-        <span className="ifx-status">
-          <i aria-hidden="true" />
-          Founding beta · Closed
-        </span>
         <h1 className="display">
           The beta is full.
           <br />
@@ -33,7 +29,6 @@ export default function Invite() {
       </section>
 
       <section className="ifx-ways">
-        <p className="micro">Two ways in</p>
         <div className="ifx-cards">
           <div className="ifx-card ft">
             <div className="ifx-top">

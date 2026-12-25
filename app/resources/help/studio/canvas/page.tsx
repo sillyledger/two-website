@@ -12,7 +12,6 @@ export default function CanvasArticle() {
       <HelpSidebar activeHref="/resources/help/studio/canvas" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Studio</p>
         <h1 className="display">Canvas</h1>
         <p className="harticle-meta">3 min read · Last updated Sep 2026</p>
 

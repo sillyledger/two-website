@@ -33,7 +33,6 @@ export default function ForCreativesPage() {
   return (
     <div className="features-frame">
       <section className="crx-hero">
-        <p className="micro">For creatives</p>
         <h1 className="display">
           Moodboard first.
           <br />
@@ -57,7 +56,6 @@ export default function ForCreativesPage() {
       <CanvasDemo />
 
       <section className="crx-section">
-        <p className="micro">How it flows</p>
         <div className="crx-steps">
           {FLOW.map((s, i) => (
             <div className="crx-step" key={s.n}>
@@ -72,7 +70,6 @@ export default function ForCreativesPage() {
 
       <section className="crx-section crx-two">
         <div>
-          <p className="micro">Made for</p>
           <h2 className="display">
             The whole project.
             <br />
@@ -91,7 +88,6 @@ export default function ForCreativesPage() {
 
       <section className="crx-section crx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             Made to look at.
             <br />

@@ -66,7 +66,6 @@ export function ReportBugClient() {
     <div className="features-frame">
       <section className="rbx-hero">
         <div>
-          <p className="micro">Report a bug</p>
           <h1 className="display">
             Help us fix it fast.
             <br />
@@ -100,9 +99,6 @@ export function ReportBugClient() {
         </div>
 
         <div className="rbx-panel" aria-live="polite">
-          <p className="micro">
-            What to include · <span className="rbx-panel-cat">{active.cat}</span>
-          </p>
           <p className="display rbx-panel-h">Here&apos;s what helps us the most</p>
           <ul className="rbx-list">
             {active.list.map((item) => (

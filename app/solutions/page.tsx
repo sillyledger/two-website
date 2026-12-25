@@ -19,7 +19,6 @@ export default function SolutionsPage() {
   return (
     <div className="features-frame">
       <section className="six-hero">
-        <p className="micro">Solutions</p>
         <h1 className="display">
           One editor.
           <br />
@@ -35,7 +34,6 @@ export default function SolutionsPage() {
 
       <section className="six-section six-two">
         <div>
-          <p className="micro">In every version</p>
           <h2 className="display">
             Pick any one.
             <br />

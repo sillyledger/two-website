@@ -117,7 +117,6 @@ export function PricingClient() {
   return (
     <div className="hero-frame">
       <section className="pp-hero">
-        <p className="micro">Pricing</p>
         <h1 className="display">One price. Never per seat.</h1>
         <p className="pp-sub">
           Start free and stay free as long as you like. Upgrade when you need more room, or pay once and keep Pro for

@@ -20,8 +20,6 @@ export default function StudioCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" style={{ background: "var(--clay)" }} />
-        <p className="micro">Studio</p>
         <h1 className="display">Freeform thinking in TWO.</h1>
         <p>Canvas: an open board to pin, sketch, and connect ideas.</p>
       </section>

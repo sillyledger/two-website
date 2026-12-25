@@ -86,8 +86,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </article>
 
         {related.length > 0 && (
-          <section className="bl-related">
-            <p className="bl-related-label">More from the blog</p>
+          <section className="bl-related" aria-label="More from the blog">
             <div className="bl-related-grid">
               {related.map((r) => (
                 <Link key={r.id} href={`/blog/${r.slug}`} className="bl-related-card">

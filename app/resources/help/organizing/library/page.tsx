@@ -12,7 +12,6 @@ export default function LibraryArticle() {
       <HelpSidebar activeHref="/resources/help/organizing/library" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Organizing</p>
         <h1 className="display">Using your Library</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

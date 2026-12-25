@@ -140,7 +140,6 @@ export function HelpCenterClient() {
     <div className="features-frame">
       <section className="hc-hero">
         <div className="hc-hero-left">
-          <p className="micro">Help Center</p>
           <h1 className="display">How can we help?</h1>
           <p>Guides and answers to get the most out of TWO.</p>
         </div>

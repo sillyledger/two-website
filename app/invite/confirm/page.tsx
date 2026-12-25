@@ -17,7 +17,6 @@ export default async function ConfirmWaitlist({
   return (
     <div className="features-frame ivx">
       <section className="ivx-confirm">
-        <p className="micro ivx-eyebrow">Founding beta</p>
         {isSuccess ? (
           <>
             <h1 className="display">

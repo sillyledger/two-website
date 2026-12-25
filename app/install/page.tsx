@@ -20,7 +20,6 @@ export default function InstallPage() {
   return (
     <div className="features-frame">
       <section className="inx-hero">
-        <p className="micro">Install</p>
         <h1 className="display">
           Install TWO.
           <br />
@@ -53,7 +52,6 @@ export default function InstallPage() {
 
       <section className="inx-section inx-two">
         <div>
-          <p className="micro">Good to know</p>
           <h2 className="display">
             Same TWO.
             <br />

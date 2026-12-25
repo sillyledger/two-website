@@ -10,7 +10,6 @@ export default function CompareIndexPage() {
   return (
     <div className="features-frame">
       <section className="cpx-hero">
-        <p className="micro">Compare</p>
         <h1 className="display">
           TWO, compared.
           <br />

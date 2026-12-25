@@ -7,7 +7,6 @@ export const metadata: Metadata = {
 export default function TermsOfService() {
   return (
     <main className="legal-page">
-      <p className="legal-eyebrow">Legal</p>
       <h1>Terms of Service</h1>
       <p className="legal-updated">Last updated: October 2, 2026</p>
 

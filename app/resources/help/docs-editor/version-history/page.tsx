@@ -12,7 +12,6 @@ export default function VersionHistoryArticle() {
       <HelpSidebar activeHref="/resources/help/docs-editor/version-history" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Docs &amp; Editor</p>
         <h1 className="display">Version history</h1>
         <p className="harticle-meta">3 min read · Last updated Aug 2026</p>
 

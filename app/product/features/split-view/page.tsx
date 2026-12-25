@@ -56,7 +56,6 @@ export default function SplitViewPage() {
 
       <section className="svx-section svx-two">
         <div>
-          <p className="micro">Made for</p>
           <h2 className="display">
             Reading and writing
             <br />
@@ -74,7 +73,6 @@ export default function SplitViewPage() {
       </section>
 
       <section className="svx-section">
-        <p className="micro">How it works</p>
         <div className="svx-steps">
           {STEPS.map((s, i) => (
             <div className="svx-step" key={s.n}>
@@ -89,7 +87,6 @@ export default function SplitViewPage() {
 
       <section className="svx-section svx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             Two panes.
             <br />

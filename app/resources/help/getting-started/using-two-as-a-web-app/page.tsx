@@ -12,7 +12,6 @@ export default function UsingTwoAsAWebAppArticle() {
       <HelpSidebar activeHref="/resources/help/getting-started/using-two-as-a-web-app" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Getting Started</p>
         <h1 className="display">Using TWO as a web app</h1>
         <p className="harticle-meta">3 min read · Last updated October 2026</p>
 

@@ -13,7 +13,6 @@ export default function DemoPage() {
     <div className="features-frame">
       <section className="dv-hero">
         <div>
-          <p className="micro">Live demo · No signup</p>
           <h1 className="display">
             Try TWO
             <br />

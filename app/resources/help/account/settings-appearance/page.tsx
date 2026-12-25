@@ -12,7 +12,6 @@ export default function SettingsAppearanceArticle() {
       <HelpSidebar activeHref="/resources/help/account/settings-appearance" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Account</p>
         <h1 className="display">Settings &amp; appearance</h1>
         <p className="harticle-meta">3 min read · Last updated Aug 2026</p>
 

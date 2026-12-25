@@ -48,7 +48,6 @@ export default function LiveSyncPage() {
       </section>
 
       <section className="lsx-section">
-        <p className="micro">How it works</p>
         <div className="lsx-steps">
           {STEPS.map((s, i) => (
             <div className="lsx-step" key={s.n}>
@@ -63,7 +62,6 @@ export default function LiveSyncPage() {
 
       <section className="lsx-section lsx-glance">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             One version.
             <br />

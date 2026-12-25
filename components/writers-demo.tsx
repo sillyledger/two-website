@@ -38,7 +38,6 @@ export function SplitDraftDemo() {
     <section className="wrx-demo">
       <div className="wrx-demo-head">
         <div>
-          <p className="micro">Try it</p>
           <h2 className="display wrx-h">Write with the notes open.</h2>
         </div>
         <p className="wrx-demo-sub">Type in the draft and switch the doc beside it, the way split view works in the app.</p>

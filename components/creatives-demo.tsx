@@ -92,7 +92,6 @@ export function CanvasDemo() {
 
   return (
     <section className="crx-demo">
-      <p className="micro">Try a canvas</p>
       <div className="crx-demo-grid">
         <div className="crx-demo-side">
           <h2 className="display crx-h">Pin it all down.</h2>

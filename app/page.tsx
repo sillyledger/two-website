@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { createClient } from "../lib/supabase";
 import { HomeHero } from "@/components/home-hero";
+import { HomeJourney } from "@/components/home-journey";
 import { PageCta } from "@/components/page-cta";
 
 export const metadata: Metadata = {
@@ -41,73 +42,12 @@ export default async function Home() {
       </div>
 
       {/* ============ JOURNEY ============ */}
-      <section className="hm-wrap hm-section">
-        <div className="hm-head">
-          <div>
-            <span className="hm-num">How work moves through TWO</span>
-            <h2 className="display">From rough idea<br />to finished doc.</h2>
-          </div>
-          <p>
-            Docs are for finished thinking. Studio is for the unfinished kind. An idea can travel all the way from a
-            one-line note to a doc you write with your research open beside it.
-          </p>
-        </div>
-
-        <div className="hm-steps">
-          <div className="hm-step">
-            <div className="hm-vis hm-vis-ideas">
-              <div className="hm-mini-head"><b>Ideas</b><span>24</span></div>
-              <div className="hm-mini-row"><i style={{ background: "#6ec39a" }} />Why I write without AI</div>
-              <div className="hm-mini-row"><i style={{ background: "#5a5a64" }} /><span className="t">Harbor photo essay</span><span className="hm-turn sm">Turn into Doc</span></div>
-              <div className="hm-mini-row"><i style={{ background: "#e0a44d" }} />Episode 12</div>
-            </div>
-            <span className="hm-num sm">01</span>
-            <b>Capture in Ideas</b>
-            <span>A simple list of what you might write next, with a status and a place it will live.</span>
-          </div>
-          <div className="hm-step">
-            <div className="hm-vis hm-vis-canvas" aria-hidden="true">
-              <span className="c-text">Hook ideas</span>
-              <span className="c-shape">Calm</span>
-              <span className="c-swatch" />
-              <span className="c-diamond" />
-            </div>
-            <span className="hm-num sm">02</span>
-            <b>Work it out on a Canvas</b>
-            <span>Pin docs and notes, add colors and shapes, draw the connections.</span>
-          </div>
-          <div className="hm-step">
-            <div className="hm-vis hm-vis-doc">
-              <b className="title">Harbor photo essay</b>
-              <span className="from">From Ideas</span>
-              <div className="hm-ln" style={{ width: "94%" }} />
-              <div className="hm-ln" style={{ width: "84%" }} />
-              <div className="hm-ln" style={{ width: "70%" }} />
-              <div className="hm-ln" style={{ width: "88%" }} />
-            </div>
-            <span className="hm-num sm">03</span>
-            <b>Turn it into a Doc</b>
-            <span>One click. The doc stays linked to its idea, both ways.</span>
-          </div>
-          <div className="hm-step">
-            <div className="hm-vis hm-vis-split" aria-hidden="true">
-              <div className="p"><b>Harbor essay</b><div className="hm-ln" style={{ width: "90%" }} /><div className="hm-ln" style={{ width: "76%" }} /><div className="hm-ln" style={{ width: "84%" }} /></div>
-              <div className="s"><span /></div>
-              <div className="p alt"><b>Canvas notes</b><div className="hm-ln clay" style={{ width: "80%" }} /><div className="hm-ln" style={{ width: "66%" }} /></div>
-            </div>
-            <span className="hm-num sm">04</span>
-            <b>Write it side by side</b>
-            <span>Open your canvas notes next to the draft in split view.</span>
-          </div>
-        </div>
-        <a href="/product/features/studio" className="hm-link">Explore Studio →</a>
-      </section>
+      <HomeJourney />
 
       {/* ============ TOOLKIT COLLAGE ============ */}
       <section className="hm-wrap hm-section">
         <div className="hm-head">
           <div>
-            <span className="hm-num">The rest of the toolkit</span>
             <h2 className="display">Quietly there<br />when you need it.</h2>
           </div>
           <div className="hm-head-r">
@@ -203,7 +143,6 @@ export default async function Home() {
       {/* ============ PRICING ============ */}
       <section className="hm-wrap hm-section">
         <div className="hm-center">
-          <p className="micro">Pricing</p>
           <h2 className="display">Free to start. Or pay once.</h2>
           <p>Pro is $6 a month with a 14-day trial, or $99 once for life. Never per seat.</p>
         </div>
@@ -255,7 +194,6 @@ export default async function Home() {
       <section className="hm-wrap hm-section">
         <div className="hm-blog-head">
           <div>
-            <p className="micro">From the blog</p>
             <h2 className="display">Notes on writing, and building TWO.</h2>
           </div>
           <a href="/blog" className="hm-link">Read all posts →</a>

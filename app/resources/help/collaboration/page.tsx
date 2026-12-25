@@ -25,8 +25,6 @@ export default function CollaborationCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" style={{ background: "var(--indigo)" }} />
-        <p className="micro">Collaboration</p>
         <h1 className="display">Working together in TWO.</h1>
         <p>Shared workspaces and staying on top of what&apos;s changed.</p>
       </section>

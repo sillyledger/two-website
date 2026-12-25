@@ -9,7 +9,6 @@ export function ComparePage({ c }: { c: Competitor }) {
   return (
     <div className="features-frame">
       <section className="cpx-hero">
-        <p className="micro">Compare</p>
         <h1 className="display">
           TWO vs
           <br />
@@ -28,7 +27,6 @@ export function ComparePage({ c }: { c: Competitor }) {
       </section>
 
       <section className="cpx-short">
-        <p className="micro">The short version</p>
         <div className="cpx-picks">
           <div className="cpx-pick">
             <h2>Pick {c.name} if</h2>
@@ -51,7 +49,6 @@ export function ComparePage({ c }: { c: Competitor }) {
 
       <section className="cpx-section cpx-table-wrap">
         <div>
-          <p className="micro">Side by side</p>
           <h2 className="display">
             Where they
             <br />

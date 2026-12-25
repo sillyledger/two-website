@@ -12,7 +12,6 @@ export default function SharedWorkspacesArticle() {
       <HelpSidebar activeHref="/resources/help/collaboration/shared-workspaces" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Collaboration</p>
         <h1 className="display">Shared workspaces</h1>
         <p className="harticle-meta">3 min read · Last updated Aug 2026</p>
 

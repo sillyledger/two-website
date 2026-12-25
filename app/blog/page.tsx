@@ -19,7 +19,6 @@ export default async function BlogPage() {
     <div className="features-frame">
       <section className="bx-hero">
         <div>
-          <p className="micro">Blog</p>
           <h1 className="display">
             Notes on writing.
             <br />

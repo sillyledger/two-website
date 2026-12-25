@@ -12,7 +12,6 @@ export default function SplitViewArticle() {
       <HelpSidebar activeHref="/resources/help/docs-editor/split-view" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Docs &amp; Editor</p>
         <h1 className="display">Using split view</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

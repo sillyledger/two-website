@@ -30,8 +30,6 @@ export default function GettingStartedCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" />
-        <p className="micro">Getting Started</p>
         <h1 className="display">New to TWO? Start here.</h1>
         <p>Create your first doc, use templates, and set up the web app.</p>
       </section>

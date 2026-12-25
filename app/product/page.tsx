@@ -8,7 +8,6 @@ export default function ProductPage() {
   return (
     <div className="features-frame">
       <section className="rs-hero">
-        <p className="micro">Product</p>
         <h1 className="display">Everything you need.<br />Nothing you don&apos;t.</h1>
         <p>TWO is built around how you actually think and write — focused, fast, and always in sync.</p>
       </section>

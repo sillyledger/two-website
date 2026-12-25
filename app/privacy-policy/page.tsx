@@ -7,7 +7,6 @@ export const metadata: Metadata = {
 export default function PrivacyPolicy() {
   return (
     <main className="legal-page">
-      <p className="legal-eyebrow">Legal</p>
       <h1>Privacy Policy</h1>
       <p className="legal-updated">Last updated: October 2, 2026</p>
 

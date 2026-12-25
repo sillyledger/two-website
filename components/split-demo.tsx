@@ -99,7 +99,6 @@ export function SplitDemo() {
         <div className="svx-panes" ref={panesRef}>
           <div className="svx-pane" style={{ flexBasis: `${split}%` }}>
             <div className="svx-doc" contentEditable suppressContentEditableWarning>
-              <span className="svx-kind">Doc</span>
               <h3>Chapter three</h3>
               <p>By the time the ferry came in, Ana had already decided not to tell anyone about the letter.</p>
               <p>
@@ -122,7 +121,6 @@ export function SplitDemo() {
           </div>
           <div className="svx-pane alt">
             <div key={cur.title} className="svx-doc" contentEditable suppressContentEditableWarning>
-              <span className="svx-kind">{cur.kind}</span>
               <h3>{cur.title}</h3>
               <p>{cur.body}</p>
             </div>

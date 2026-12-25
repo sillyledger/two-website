@@ -43,7 +43,6 @@ export default function ForSoloPage() {
   return (
     <div className="features-frame">
       <section className="slx-hero">
-        <p className="micro">For solo work</p>
         <h1 className="display">
           One person.
           <br />
@@ -68,7 +67,6 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <p className="micro">Made for</p>
           <h2 className="display">
             One person.
             <br />
@@ -87,7 +85,6 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <p className="micro">Honest about it</p>
           <h2 className="display">
             It won&apos;t run
             <br />
@@ -97,7 +94,7 @@ export default function ForSoloPage() {
         </div>
         <div className="slx-yn-cols">
           <div>
-            <p className="micro">In TWO</p>
+            <p className="list-label">In TWO</p>
             {IN_TWO.map((x) => (
               <div className="slx-yn" key={x}>
                 <i aria-hidden="true">✓</i>
@@ -106,7 +103,7 @@ export default function ForSoloPage() {
             ))}
           </div>
           <div>
-            <p className="micro">Not in TWO</p>
+            <p className="list-label">Not in TWO</p>
             {NOT_IN_TWO.map((x) => (
               <div className="slx-yn no" key={x}>
                 <i aria-hidden="true">×</i>
@@ -119,7 +116,6 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             Fair price.
             <br />

@@ -12,7 +12,6 @@ export default function UsingTemplatesArticle() {
       <HelpSidebar activeHref="/resources/help/getting-started/using-templates" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Getting Started</p>
         <h1 className="display">Using templates</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

@@ -12,7 +12,6 @@ export default function BillingPlansArticle() {
       <HelpSidebar activeHref="/resources/help/account/billing-plans" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Account</p>
         <h1 className="display">Billing &amp; plans</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 

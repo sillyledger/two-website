@@ -8,7 +8,6 @@ export default function ResourcesPage() {
   return (
     <div className="features-frame">
       <section className="rs-hero">
-        <p className="micro">Resources</p>
         <h1 className="display">Everything to get<br />the most from TWO.</h1>
         <p>Templates to start faster, guides when you&apos;re stuck, and thoughts on writing along the way.</p>
       </section>

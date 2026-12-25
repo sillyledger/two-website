@@ -30,8 +30,6 @@ export default function OrganizingCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <div className="hc-cat-mark" style={{ background: "var(--green)" }} />
-        <p className="micro">Organizing</p>
         <h1 className="display">Keeping your work in order.</h1>
         <p>Folders, your Library, favorites, and finding things fast.</p>
       </section>

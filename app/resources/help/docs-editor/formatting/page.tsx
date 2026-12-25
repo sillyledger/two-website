@@ -12,7 +12,6 @@ export default function FormattingArticle() {
       <HelpSidebar activeHref="/resources/help/docs-editor/formatting" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Docs &amp; Editor</p>
         <h1 className="display">Formatting</h1>
         <p className="harticle-meta">4 min read · Last updated May 2026</p>
 

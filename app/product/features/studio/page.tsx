@@ -45,10 +45,6 @@ export default function StudioFeaturePage() {
         </div>
         <div className="sd-hero-grid">
           <div>
-            <p className="sd-eyebrow">
-              <span className="micro">Studio</span>
-              <span className="sd-tag">Beta</span>
-            </p>
             <h1 className="display">For the thinking<br />that isn&apos;t a doc yet.</h1>
           </div>
           <div>
@@ -157,7 +153,6 @@ export default function StudioFeaturePage() {
       {/* ============ IDEAS ============ */}
       <section className="sd-split">
         <div>
-          <p className="micro">Ideas</p>
           <h2 className="display">A list of what you<br />might write next.</h2>
           <p className="sd-body">
             Give each idea a type, a status and the place it will live, like your blog or your newsletter. Sort it as
@@ -200,7 +195,6 @@ export default function StudioFeaturePage() {
           </div>
         </div>
         <div>
-          <p className="micro">Turn into Doc</p>
           <h2 className="display">When it&apos;s ready,<br />it becomes a doc.</h2>
           <p className="sd-body">
             One click creates a real doc from any idea and moves it to In progress. The two stay linked: rename the
@@ -211,7 +205,6 @@ export default function StudioFeaturePage() {
 
       {/* ============ HOW IT WORKS ============ */}
       <section className="sd-section">
-        <p className="micro">How it works</p>
         <div className="sd-steps">
           {STEPS.map((s) => (
             <div className="sd-step" key={s.n}>
@@ -225,7 +218,6 @@ export default function StudioFeaturePage() {
 
       {/* ============ DOCS / NOTES / STUDIO ============ */}
       <section className="sd-section">
-        <p className="micro">Docs, Notes or Studio?</p>
         <h2 className="display">Three places, three jobs.</h2>
         <div className="sd-table-wrap">
           <div className="sd-table">
@@ -247,7 +239,6 @@ export default function StudioFeaturePage() {
 
       {/* ============ AT A GLANCE ============ */}
       <section className="sd-section">
-        <p className="micro">At a glance</p>
         <div className="sd-specs">
           {SPECS.map((s) => (
             <div className="sd-spec" key={s.label}>

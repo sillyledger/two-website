@@ -58,7 +58,6 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-invite">
         <div>
-          <p className="micro">Invite</p>
           <h2 className="display">
             Pick who joins.
             <br />
@@ -74,7 +73,6 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-two">
         <div>
-          <p className="micro">Made for</p>
           <h2 className="display">
             A few people.
             <br />
@@ -92,7 +90,6 @@ export default function SharedWorkspacesPage() {
       </section>
 
       <section className="swx-section">
-        <p className="micro">How it works</p>
         <div className="swx-steps">
           {STEPS.map((s, i) => (
             <div className="swx-step" key={s.n}>
@@ -107,7 +104,6 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-two">
         <div>
-          <p className="micro">At a glance</p>
           <h2 className="display">
             Private first.
             <br />

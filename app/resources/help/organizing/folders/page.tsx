@@ -12,7 +12,6 @@ export default function FoldersArticle() {
       <HelpSidebar activeHref="/resources/help/organizing/folders" />
 
       <article className="harticle">
-        <p className="harticle-eyebrow">Organizing</p>
         <h1 className="display">Using folders</h1>
         <p className="harticle-meta">2 min read · Last updated Aug 2026</p>
 
