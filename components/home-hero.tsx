@@ -67,7 +67,7 @@ export function HomeHero() {
     <section className="hm-wrap hs-hero">
       <h1 className="display">Two docs. One screen.</h1>
       <p className="hs-sub">
-        A minimal writing app that runs in your browser. Your draft on one side, your notes on the other.
+        A minimal writing app with split view. Your draft on one side, your notes on the other.
       </p>
       <div className="hs-actions">
         <a href="https://app.two.so/signup" className="hs-btn">Start writing free</a>
