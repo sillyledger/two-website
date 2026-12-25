@@ -4665,3 +4665,15 @@ button.hm-sbi:hover { background: rgba(255,255,255,0.07); color: #e8e7e1; }
   .hcat-header > p:last-child { grid-row: auto; }
   .fh-share { grid-template-columns: 1fr; }
 }
+
+/* One color per heading: no grey second lines */
+h1.display span, h2.display span, .pcta-title span, .fh-share p span, .six-h span { color: inherit; }
+
+/* No dark glow around the app windows */
+.fh-window, .hm-fcard, .dv-frame, .ivx-split, .lsx-dev, .svx-win { box-shadow: none; }
+
+/* Studio page: headline stays on two lines */
+.sd-hero h1 { font-size: clamp(34px, 4.4vw, 62px); }
+@media (max-width: 860px) {
+  .sd-hero h1 { font-size: clamp(28px, 9.6vw, 48px); }
+}
