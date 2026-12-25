@@ -10,9 +10,9 @@ export default function ProductFeaturesPage() {
     <div className="features-frame">
       {/* ============ HERO ============ */}
       <section className="fh-hero">
-        <h1 className="display">Write. Think. Organize.</h1>
+        <h1 className="display">Features</h1>
         <p className="fh-sub">
-          Everything in TWO, grouped by what you are trying to get done. No AI, no databases, nothing to set up.
+          Everything you can do in TWO. There is no AI and no databases.
         </p>
         <div className="fh-toc">
           <a href="#write"><i>01</i>Write</a>
@@ -27,10 +27,10 @@ export default function ProductFeaturesPage() {
       <section id="write" className="fh-section">
         <div className="fh-head">
           <div>
-            <h2 className="display">Where finished<br />thinking lives.</h2>
+            <h2 className="display">Docs and split view</h2>
           </div>
           <div className="fh-head-r">
-            <p>A calm editor, and a second doc right beside it when you need one. Split view is the reason TWO exists.</p>
+            <p>Write in one doc and open a second one beside it. Each side scrolls on its own.</p>
             <a href="/product/features/split-view">Explore split view →</a>
           </div>
         </div>
@@ -112,10 +112,10 @@ export default function ProductFeaturesPage() {
       <section id="think" className="fh-band">
         <div className="fh-head">
           <div>
-            <h2 className="display">For the thinking<br />that isn&apos;t a doc yet.</h2>
+            <h2 className="display">Studio</h2>
           </div>
           <div className="fh-head-r">
-            <p>Studio holds everything before a doc: a list of ideas and an open canvas to work them out. When one is ready, it becomes a doc.</p>
+            <p>Studio has a list for your ideas and a canvas to work them out. You can turn any idea into a doc.</p>
             <a href="/product/features/studio">Explore Studio → <span className="fh-tag new">Beta</span></a>
           </div>
         </div>
@@ -177,10 +177,10 @@ export default function ProductFeaturesPage() {
       <section id="organize" className="fh-section">
         <div className="fh-head">
           <div>
-            <h2 className="display">Find anything<br />without a system.</h2>
+            <h2 className="display">Search, folders and notes</h2>
           </div>
           <div className="fh-head-r">
-            <p>Everything lives in one sidebar. No setup, no hierarchy you have to design before you can start.</p>
+            <p>Your docs, folders, notes and tasks are all in one sidebar.</p>
           </div>
         </div>
 
@@ -264,10 +264,10 @@ export default function ProductFeaturesPage() {
       <section id="track" className="fh-section">
         <div className="fh-head">
           <div>
-            <h2 className="display">Nothing gets lost.</h2>
+            <h2 className="display">Sync and history</h2>
           </div>
           <div className="fh-head-r">
-            <p>There is no save button. Every change is kept, and you can always go back.</p>
+            <p>Docs save as you type, and you can restore earlier versions.</p>
           </div>
         </div>
 
@@ -302,16 +302,15 @@ export default function ProductFeaturesPage() {
       {/* ============ 05 SHARE (one line) ============ */}
       <section id="share" className="fh-share">
         <p className="display">
-          Private first. Open a shared workspace for a client or collaborator when you need one.{" "}
-          <span>Flat price, no seats.</span>
+          Open a shared workspace to write with a client or a coworker.{" "}
+          <span>The price stays the same when you invite people.</span>
         </p>
         <a href="/product/features/shared-workspaces">Shared workspaces → <span className="fh-tag pro">Pro</span></a>
       </section>
 
       {/* ============ CTA ============ */}
       <PageCta
-        title="Everything but sharing"
-        subtitle="is on the Free plan."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "See pricing", href: "/pricing" }}
         note="Try Pro for 14 days, no card."

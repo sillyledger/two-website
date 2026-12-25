@@ -17,7 +17,7 @@ const ARTICLES: { title: string; desc: string; href: string }[] = [
   },
   {
     title: "Favorites & Quick Jump",
-    desc: "Pin what matters and jump to any doc with ⌘K.",
+    desc: "Pin docs and open any doc with ⌘K.",
     href: "/resources/help/organizing/favorites-quick-jump",
   },
 ];
@@ -30,7 +30,7 @@ export default function OrganizingCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <h1 className="display">Keeping your work in order.</h1>
+        <h1 className="display">Organizing</h1>
         <p>Folders, your Library, favorites, and finding things fast.</p>
       </section>
 

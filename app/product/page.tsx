@@ -8,8 +8,8 @@ export default function ProductPage() {
   return (
     <div className="features-frame">
       <section className="rs-hero">
-        <h1 className="display">Everything you need.<br />Nothing you don&apos;t.</h1>
-        <p>TWO is built around how you actually think and write — focused, fast, and always in sync.</p>
+        <h1 className="display">Product</h1>
+        <p>TWO is a docs editor with split view, live sync and shared workspaces.</p>
       </section>
 
       <div className="rs-grid">
@@ -21,7 +21,7 @@ export default function ProductPage() {
             </svg>
           </div>
           <div className="rs-title">Split View</div>
-          <div className="rs-desc">Two docs, one screen. Drag to resize, reference and write at the same time.</div>
+          <div className="rs-desc">Open two docs side by side and drag the divider to resize them.</div>
           <div className="rs-cta">See how it works →</div>
         </a>
 
@@ -33,7 +33,7 @@ export default function ProductPage() {
             </svg>
           </div>
           <div className="rs-title">Live Sync</div>
-          <div className="rs-desc">Every device, always current. Changes appear instantly — no manual saves, no conflicts.</div>
+          <div className="rs-desc">Edits save as you type and show up on your other devices.</div>
           <div className="rs-cta">See how it works →</div>
         </a>
 
@@ -46,7 +46,7 @@ export default function ProductPage() {
             </svg>
           </div>
           <div className="rs-title">Shared Workspaces</div>
-          <div className="rs-desc">Bring people in, when you want it. Invite your team and edit together in real time.</div>
+          <div className="rs-desc">Invite people by email and edit the same doc at the same time.</div>
           <div className="rs-cta">See how it works →</div>
         </a>
       </div>

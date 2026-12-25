@@ -16,7 +16,7 @@ export default function VersionHistoryArticle() {
         <p className="harticle-meta">3 min read · Last updated Aug 2026</p>
 
         <p>
-          Every doc quietly keeps a history of past versions as you write, so a bad edit or an accidental
+          Every doc keeps a history of past versions as you write, so a bad edit or an accidental
           overwrite is never permanent. You can look back at any past version and restore it in a click.
         </p>
 
@@ -81,7 +81,7 @@ export default function VersionHistoryArticle() {
           </tbody>
         </table>
         <p>
-          On the free plan, once a doc has more than 3 saved versions, the oldest one is quietly dropped as a new
+          On the free plan, once a doc has more than 3 saved versions, the oldest one is deleted as a new
           one is saved. There&apos;s no warning or interruption, older versions just roll off. On Pro and Team,
           every version from the last 30 days stays available.
         </p>

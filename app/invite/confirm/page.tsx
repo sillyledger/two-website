@@ -19,11 +19,7 @@ export default async function ConfirmWaitlist({
       <section className="ivx-confirm">
         {isSuccess ? (
           <>
-            <h1 className="display">
-              You&apos;re confirmed.
-              <br />
-              <span>Welcome in.</span>
-            </h1>
+            <h1 className="display">You&apos;re confirmed</h1>
             <p>Welcome to the founding beta. We&apos;ll email you when your invite opens.</p>
             <div className="ivx-confirm-btns">
               <Link href="/demo" className="ivx-btn solid">Try the live demo</Link>
@@ -32,11 +28,7 @@ export default async function ConfirmWaitlist({
           </>
         ) : (
           <>
-            <h1 className="display">
-              Link expired.
-              <br />
-              <span>Let&apos;s try again.</span>
-            </h1>
+            <h1 className="display">This link has expired</h1>
             <p>Confirm links expire after 48 hours, or this one may be invalid. Join again and we&apos;ll send a fresh link.</p>
             <div className="ivx-confirm-btns">
               <Link href="/invite" className="ivx-btn solid">Try again</Link>

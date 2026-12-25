@@ -25,7 +25,7 @@ export default function AccountCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <h1 className="display">Your account, your way.</h1>
+        <h1 className="display">Account</h1>
         <p>Profile, appearance, regional settings, and billing.</p>
       </section>
 

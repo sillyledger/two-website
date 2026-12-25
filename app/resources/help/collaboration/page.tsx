@@ -25,8 +25,8 @@ export default function CollaborationCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <h1 className="display">Working together in TWO.</h1>
-        <p>Shared workspaces and staying on top of what&apos;s changed.</p>
+        <h1 className="display">Collaboration</h1>
+        <p>Shared workspaces and activity.</p>
       </section>
 
       <div className="hcat-list">

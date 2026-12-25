@@ -8,8 +8,8 @@ export default function ResourcesPage() {
   return (
     <div className="features-frame">
       <section className="rs-hero">
-        <h1 className="display">Everything to get<br />the most from TWO.</h1>
-        <p>Templates to start faster, guides when you&apos;re stuck, and thoughts on writing along the way.</p>
+        <h1 className="display">Resources</h1>
+        <p>Templates, help articles and the blog.</p>
       </section>
 
       <div className="rs-grid">
@@ -22,7 +22,7 @@ export default function ResourcesPage() {
             </svg>
           </div>
           <div className="rs-title">Templates</div>
-          <div className="rs-desc">Start fast, every time. Meeting notes, briefs, weekly reviews — ready to fill in.</div>
+          <div className="rs-desc">Meeting notes, briefs and weekly reviews you can fill in.</div>
           <div className="rs-cta">Browse templates →</div>
         </a>
 
@@ -35,7 +35,7 @@ export default function ResourcesPage() {
             </svg>
           </div>
           <div className="rs-title">Help &amp; Guides</div>
-          <div className="rs-desc">Docs on getting the most from TWO — from your first doc to advanced split-view moves.</div>
+          <div className="rs-desc">Help articles for every part of TWO.</div>
           <div className="rs-cta">Browse guides →</div>
         </a>
 
@@ -49,7 +49,7 @@ export default function ResourcesPage() {
             </svg>
           </div>
           <div className="rs-title">Blog</div>
-          <div className="rs-desc">Thoughts on writing, focus, and the tools we use to think — and what we&apos;re building.</div>
+          <div className="rs-desc">Posts about writing and about TWO.</div>
           <div className="rs-cta">Read the blog →</div>
         </a>
       </div>

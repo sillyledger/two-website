@@ -3,7 +3,7 @@ import { CanvasDemo } from "@/components/creatives-demo";
 import { PageCta } from "@/components/page-cta";
 
 export const metadata: Metadata = {
-  title: "TWO for Creatives: Canvas, Ideas and Calm Writing | TWO",
+  title: "TWO for Creatives: Canvas, Ideas and Docs | TWO",
 };
 
 const FLOW = [
@@ -16,7 +16,7 @@ const USES = [
   { t: "Brand and identity", d: "Collect colors and references on a canvas, then write the brand brief from it." },
   { t: "Shoots and campaigns", d: "Location photos, a shot list and the client's notes, pinned together before the day." },
   { t: "Long writing", d: "Chapters in tabs, research open in split view, and 30 days of version history on Pro." },
-  { t: "Client work", d: "Write the proposal in a calm editor and export a clean PDF to send." },
+  { t: "Client work", d: "Write the proposal and export it as a PDF." },
 ];
 
 const SPECS = [
@@ -33,14 +33,9 @@ export default function ForCreativesPage() {
   return (
     <div className="features-frame">
       <section className="crx-hero">
-        <h1 className="display">
-          Moodboard first.
-          <br />
-          <span>Then the words.</span>
-        </h1>
+        <h1 className="display">TWO for creatives</h1>
         <p className="crx-intro">
-          Collect images, colors and references on a canvas, keep half-ideas in a list, then write the brief with
-          your notes open beside it. No AI, no clutter.
+          Collect images, colors and references on a canvas, then write the brief with your notes open beside it.
         </p>
         <div className="crx-ctas">
           <a className="crx-btn solid" href="https://app.two.so/signup">Start for free</a>
@@ -70,11 +65,7 @@ export default function ForCreativesPage() {
 
       <section className="crx-section crx-two">
         <div>
-          <h2 className="display">
-            The whole project.
-            <br />
-            In one place.
-          </h2>
+          <h2 className="display">What creatives use it for</h2>
         </div>
         <div className="crx-uses">
           {USES.map((u) => (
@@ -88,11 +79,7 @@ export default function ForCreativesPage() {
 
       <section className="crx-section crx-two">
         <div>
-          <h2 className="display">
-            Made to look at.
-            <br />
-            Made to write in.
-          </h2>
+          <h2 className="display">What&apos;s included</h2>
         </div>
         <div className="crx-specs">
           {SPECS.map((s) => (
@@ -105,8 +92,7 @@ export default function ForCreativesPage() {
       </section>
 
       <PageCta
-        title="Pin it first."
-        subtitle="Write it after."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "See Studio", href: "/product/features/studio" }}
         note="Studio is on every plan, including Free."

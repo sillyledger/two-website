@@ -26,7 +26,7 @@ const ARTICLES: Article[] = [
   {
     category: "Getting Started",
     title: "Using TWO as a web app",
-    desc: "Install TWO to your home screen for a native-like feel.",
+    desc: "Install TWO on your Dock or Home Screen.",
     href: "/resources/help/getting-started/using-two-as-a-web-app",
   },
   {
@@ -74,7 +74,7 @@ const ARTICLES: Article[] = [
   {
     category: "Organizing",
     title: "Favorites & Quick Jump",
-    desc: "Pin what matters and jump to any doc with ⌘K.",
+    desc: "Pin docs and open any doc with ⌘K.",
     href: "/resources/help/organizing/favorites-quick-jump",
   },
   {
@@ -92,7 +92,7 @@ const ARTICLES: Article[] = [
   {
     category: "Studio",
     title: "Canvas",
-    desc: "An infinite pan-and-zoom surface for freeform thinking.",
+    desc: "A board for docs, notes, images and shapes.",
     href: "/resources/help/studio/canvas",
   },
   {
@@ -140,8 +140,8 @@ export function HelpCenterClient() {
     <div className="features-frame">
       <section className="hc-hero">
         <div className="hc-hero-left">
-          <h1 className="display">How can we help?</h1>
-          <p>Guides and answers to get the most out of TWO.</p>
+          <h1 className="display">Help Center</h1>
+          <p>Help articles for every part of TWO.</p>
         </div>
         <div className="hc-search-small">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -177,7 +177,7 @@ export function HelpCenterClient() {
         <a href="/resources/help/getting-started" className="hc-cat linked">
           <div className="hc-cat-mark" />
           <div className="hc-cat-title">Getting Started</div>
-          <div className="hc-cat-desc">New to TWO? Start here. Create your first doc, use templates, and set up the web app.</div>
+          <div className="hc-cat-desc">Create your first doc, use templates, and set up the web app.</div>
           <div className="hc-cat-meta">3 articles →</div>
         </a>
         <a href="/resources/help/docs-editor" className="hc-cat linked docs">
@@ -195,13 +195,13 @@ export function HelpCenterClient() {
         <a href="/resources/help/collaboration" className="hc-cat linked">
           <div className="hc-cat-mark" style={{ background: "var(--indigo)" }} />
           <div className="hc-cat-title">Collaboration</div>
-          <div className="hc-cat-desc">Shared workspaces and staying on top of what&apos;s changed.</div>
+          <div className="hc-cat-desc">Shared workspaces and activity.</div>
           <div className="hc-cat-meta">2 articles →</div>
         </a>
         <a href="/resources/help/studio" className="hc-cat linked">
           <div className="hc-cat-mark" style={{ background: "var(--clay)" }} />
           <div className="hc-cat-title">Studio</div>
-          <div className="hc-cat-desc">An open board to pin, sketch, and connect ideas.</div>
+          <div className="hc-cat-desc">How to use Canvas.</div>
           <div className="hc-cat-meta">1 article →</div>
         </a>
         <a href="/resources/help/account" className="hc-cat linked">
@@ -231,8 +231,7 @@ export function HelpCenterClient() {
       </div>
 
       <PageCta
-        title="Can't find what you need?"
-        subtitle="Ask us directly."
+        title="Contact support"
         primary={{ label: "Contact support", href: "/contact" }}
         note="A real person reads every message."
       />

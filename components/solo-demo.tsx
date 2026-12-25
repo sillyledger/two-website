@@ -5,11 +5,11 @@ import { useState } from "react";
 type Step = { t: string; d: string; lead: string; crumb: string; rail: number; saved: boolean };
 
 const STEPS: Step[] = [
-  { t: "Catch the idea", d: "Jot it in Ideas the moment it comes up. Give it a type and a status.", lead: "Studio · Ideas", crumb: "Studio › Ideas", rail: 4, saved: false },
+  { t: "Add the idea", d: "Add it to Ideas with a type and a status.", lead: "Studio · Ideas", crumb: "Studio › Ideas", rail: 4, saved: false },
   { t: "Turn it into a doc", d: "One click makes a real doc from the idea, linked back to it.", lead: "Turn into Doc", crumb: "Docs › Retainer proposal", rail: 1, saved: true },
   { t: "Write with the notes beside it", d: "Open your call notes in split view and write without switching windows.", lead: "Split view", crumb: "Docs › Split view", rail: 1, saved: true },
   { t: "Plan the follow-up", d: "Add a task with a due date and link it to the doc it belongs to.", lead: "Planner", crumb: "Planner", rail: 3, saved: false },
-  { t: "Send it", d: "Export a clean PDF, or Markdown if it goes somewhere else.", lead: "Export", crumb: "Docs › Retainer proposal", rail: 1, saved: true },
+  { t: "Send it", d: "Export it as PDF or Markdown.", lead: "Export", crumb: "Docs › Retainer proposal", rail: 1, saved: true },
 ];
 
 const RAIL = ["Home", "Docs", "Notes", "Planner", "Studio"];
@@ -148,7 +148,7 @@ export function SoloDemo() {
   return (
     <section className="slx-demo">
       <div className="slx-grid">
-        <h2 className="display slx-h">From idea to sent.</h2>
+        <h2 className="display slx-h">Example: a client proposal</h2>
 
         <div className="slx-stage">
           <p className="slx-lead">

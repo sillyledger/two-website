@@ -8,9 +8,9 @@ export const metadata: Metadata = {
 };
 
 const USES = [
-  { t: "Research + draft", d: "Notes on one side, the article on the other. Stop losing your thread mid-sentence." },
+  { t: "Research + draft", d: "Your notes on one side, the article on the other." },
   { t: "Strategy + brief", d: "Keep your OKRs open while you write the product brief." },
-  { t: "Last week + this week", d: "Your past review beside today's. See patterns, set sharper goals." },
+  { t: "Last week + this week", d: "Last week's review beside this week's." },
   { t: "Template + your version", d: "The template on one side, your draft on the other." },
 ];
 
@@ -39,11 +39,7 @@ export default function SplitViewPage() {
           <span>/</span>
           <span className="cur">Split view</span>
         </div>
-        <h1 className="display">
-          Two docs.
-          <br />
-          <span>One screen.</span>
-        </h1>
+        <h1 className="display">Split view</h1>
         <p>
           Open any doc or note beside the one you&apos;re writing. Drag the divider to give either side more room.
           Both sides stay fully editable.
@@ -56,11 +52,7 @@ export default function SplitViewPage() {
 
       <section className="svx-section svx-two">
         <div>
-          <h2 className="display">
-            Reading and writing
-            <br />
-            at the same time.
-          </h2>
+          <h2 className="display">What people use it for</h2>
         </div>
         <div className="svx-uses">
           {USES.map((u) => (
@@ -87,11 +79,7 @@ export default function SplitViewPage() {
 
       <section className="svx-section svx-two">
         <div>
-          <h2 className="display">
-            Two panes.
-            <br />
-            No rules.
-          </h2>
+          <h2 className="display">Split view details</h2>
         </div>
         <div className="svx-specs">
           {SPECS.map((s) => (
@@ -104,8 +92,7 @@ export default function SplitViewPage() {
       </section>
 
       <PageCta
-        title="One to write."
-        subtitle="One to think."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
       />

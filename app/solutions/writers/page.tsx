@@ -3,7 +3,7 @@ import { SplitDraftDemo, IdeasBoardDemo } from "@/components/writers-demo";
 import { PageCta } from "@/components/page-cta";
 
 export const metadata: Metadata = {
-  title: "TWO for Writers and Bloggers: A Calm Editor, No AI | TWO",
+  title: "TWO for Writers and Bloggers: Docs Editor, No AI | TWO",
 };
 
 const FEATURES = [
@@ -35,14 +35,9 @@ export default function ForWritersPage() {
   return (
     <div className="features-frame">
       <section className="wrx-hero">
-        <h1 className="display">
-          Write here.
-          <br />
-          <span>Research there.</span>
-        </h1>
+        <h1 className="display">TWO for writers and bloggers</h1>
         <p className="wrx-intro">
-          A calm editor for posts, essays and newsletters, with your outline or research open beside the draft. Keep
-          your ideas in one list, export to Markdown, and never see an AI suggestion.
+          Write posts, essays and newsletters with your outline or research open beside the draft. Export to Markdown when you&apos;re done.
         </p>
         <div className="wrx-ctas">
           <a className="wrx-btn solid" href="https://app.two.so/signup">Start for free</a>
@@ -59,11 +54,7 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-pipe">
         <div>
-          <h2 className="display">
-            From idea
-            <br />
-            to published.
-          </h2>
+          <h2 className="display">Track your post ideas</h2>
           <p className="wrx-sub">
             Ideas keeps every post you might write, with a status and where it goes. Turn one into a doc when
             you&apos;re ready, mark it published when it&apos;s out. Try moving the cards.
@@ -74,11 +65,7 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <h2 className="display">
-            Quiet tools.
-            <br />
-            Real ones.
-          </h2>
+          <h2 className="display">Writing tools</h2>
         </div>
         <div className="wrx-feats">
           {FEATURES.map((f) => (
@@ -92,16 +79,12 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <h2 className="display">
-            No AI.
-            <br />
-            On purpose.
-          </h2>
+          <h2 className="display">No AI</h2>
         </div>
         <div>
           <p className="wrx-lead">
             No autocomplete, no rewrite button, no summaries. Your drafts stay yours and are never used to train
-            anything. It&apos;s just you and the page.
+            anything.
           </p>
           <p className="list-label">Also not here</p>
           {NOT_HERE.map((x) => (
@@ -115,11 +98,7 @@ export default function ForWritersPage() {
 
       <section className="wrx-section wrx-two">
         <div>
-          <h2 className="display">
-            For the draft.
-            <br />
-            Not a dashboard.
-          </h2>
+          <h2 className="display">Plans and details</h2>
         </div>
         <div className="wrx-specs">
           {SPECS.map((s) => (
@@ -132,8 +111,7 @@ export default function ForWritersPage() {
       </section>
 
       <PageCta
-        title="Start the draft."
-        subtitle="Keep your voice."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No card needed."

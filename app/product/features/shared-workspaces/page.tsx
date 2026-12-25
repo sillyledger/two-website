@@ -11,7 +11,7 @@ const USES = [
   { t: "Client work", d: "Share briefs and drafts with a client as a Viewer or Commenter. They see exactly what you choose." },
   { t: "Co-writing", d: "Two people in one doc, editing at the same time, changes showing up live." },
   { t: "Feedback rounds", d: "Invite a reviewer as a Commenter. They can respond without changing your words." },
-  { t: "A side project with a friend", d: "One shared space for the plan, the notes and the drafts. Your private work stays separate." },
+  { t: "A side project with a friend", d: "Keep the plan, notes and drafts in one shared workspace." },
 ];
 
 const STEPS = [
@@ -41,11 +41,7 @@ export default function SharedWorkspacesPage() {
           <span className="cur">Shared workspaces</span>
           <span className="swx-tag">Pro</span>
         </div>
-        <h1 className="display">
-          Write together.
-          <br />
-          <span>Only if you want.</span>
-        </h1>
+        <h1 className="display">Shared workspaces</h1>
         <p>
           Open a shared workspace for a project, invite someone by email, and write in the same doc at the same time.
           Every change shows up on their screen as you type. Your own workspace stays private.
@@ -58,11 +54,7 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-invite">
         <div>
-          <h2 className="display">
-            Pick who joins.
-            <br />
-            Pick what they do.
-          </h2>
+          <h2 className="display">Invites and roles</h2>
           <p className="swx-sub">
             Invite by email and give each person a role. Only the workspace owner can invite, and your private
             workspace is never part of it.
@@ -73,11 +65,7 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-two">
         <div>
-          <h2 className="display">
-            A few people.
-            <br />
-            One project.
-          </h2>
+          <h2 className="display">What people use it for</h2>
         </div>
         <div className="swx-uses">
           {USES.map((u) => (
@@ -104,11 +92,7 @@ export default function SharedWorkspacesPage() {
 
       <section className="swx-section swx-two">
         <div>
-          <h2 className="display">
-            Private first.
-            <br />
-            Shared on purpose.
-          </h2>
+          <h2 className="display">Shared workspace details</h2>
         </div>
         <div className="swx-specs">
           {SPECS.map((s) => (
@@ -121,8 +105,7 @@ export default function SharedWorkspacesPage() {
       </section>
 
       <PageCta
-        title="Bring someone in."
-        subtitle="Share on purpose."
+        title="Try shared workspaces free for 14 days"
         primary={{ label: "Try Pro free", href: "/pricing" }}
         secondary={{ label: "How sharing works", href: "/resources/help/collaboration/shared-workspaces" }}
         note="14 days free, no card needed."

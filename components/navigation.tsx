@@ -152,21 +152,21 @@ export function Navigation() {
                   <span className="icon">{ICON_TEMPLATE}</span>
                   <div>
                     <p className="t">Templates</p>
-                    <p className="d">Start fast, every time.</p>
+                    <p className="d">Ready-made docs you can fill in.</p>
                   </div>
                 </a>
                 <a href="/resources/help" className="simple-item">
                   <span className="icon">{ICON_HELP}</span>
                   <div>
                     <p className="t">Help &amp; Guides</p>
-                    <p className="d">Docs on getting the most from TWO.</p>
+                    <p className="d">Guides for every part of TWO.</p>
                   </div>
                 </a>
                 <a href="/blog" className="simple-item">
                   <span className="icon">{ICON_BLOG}</span>
                   <div>
                     <p className="t">Blog</p>
-                    <p className="d">Thoughts on writing and building TWO.</p>
+                    <p className="d">Posts about writing and TWO.</p>
                   </div>
                 </a>
               </div>
@@ -184,7 +184,7 @@ export function Navigation() {
                     <p className="t">
                       Mac App <span className="soon-tag">Soon</span>
                     </p>
-                    <p className="d">A dedicated Mac experience. Fast, native, lives in your dock.</p>
+                    <p className="d">A native app for Mac.</p>
                   </div>
                 </div>
                 <div className="simple-item">
@@ -193,7 +193,7 @@ export function Navigation() {
                     <p className="t">
                       iPad App <span className="soon-tag">Planned</span>
                     </p>
-                    <p className="d">A dedicated iPad experience built for the way you think and write.</p>
+                    <p className="d">A native app for iPad.</p>
                   </div>
                 </div>
                 <a href="/install" className="simple-item">
@@ -248,7 +248,7 @@ export function Navigation() {
                 <span className="icon">{ICON_SPLIT}</span>
                 <div>
                   <p className="t">Split View</p>
-                  <p className="d">Two docs, one screen. Drag to resize.</p>
+                  <p className="d">Open two docs side by side.</p>
                 </div>
               </a>
               <a href="/product/features/studio" className="mega-item">
@@ -257,21 +257,21 @@ export function Navigation() {
                   <p className="t">
                     Studio <span className="soon-tag">Beta</span>
                   </p>
-                  <p className="d">Ideas and an open canvas, before the doc.</p>
+                  <p className="d">A list of ideas and a canvas.</p>
                 </div>
               </a>
               <a href="/product/features/live-sync" className="mega-item">
                 <span className="icon">{ICON_SYNC}</span>
                 <div>
                   <p className="t">Live Sync</p>
-                  <p className="d">Every device, always current.</p>
+                  <p className="d">Edits sync across your devices.</p>
                 </div>
               </a>
               <a href="/product/features/shared-workspaces" className="mega-item">
                 <span className="icon">{ICON_SHARED}</span>
                 <div>
                   <p className="t">Shared Workspaces</p>
-                  <p className="d">Bring people in, when you want it.</p>
+                  <p className="d">Write in the same doc with others.</p>
                 </div>
               </a>
 
@@ -298,7 +298,7 @@ export function Navigation() {
                   <div className="mp-annot">Split view: drag to resize</div>
                 </div>
                 <p className="cap">
-                  The feature TWO is built around.{" "}
+                  Open two docs side by side.{" "}
                   <a href="/product/features/split-view">See how it works →</a>
                 </p>
                 <p className="cap report-link">
@@ -328,21 +328,21 @@ export function Navigation() {
                 <span className="icon">{ICON_BOARD}</span>
                 <div>
                   <p className="t">For Creatives</p>
-                  <p className="d">Designers and makers who think in boards, references and briefs.</p>
+                  <p className="d">Moodboards, references and briefs.</p>
                 </div>
               </a>
               <a href="/solutions/solo" className="mega-item">
                 <span className="icon">{ICON_SOLO}</span>
                 <div>
                   <p className="t">For Solo Operators</p>
-                  <p className="d">Founders and freelancers running everything themselves.</p>
+                  <p className="d">Proposals, client notes and plans.</p>
                 </div>
               </a>
               <a href="/solutions/teams" className="mega-item">
                 <span className="icon">{ICON_TEAM}</span>
                 <div>
                   <p className="t">For Small Teams</p>
-                  <p className="d">Teams that move fast and don&apos;t want their docs app to slow them down.</p>
+                  <p className="d">Shared docs for up to 3 people on Pro.</p>
                 </div>
               </a>
 
@@ -358,10 +358,10 @@ export function Navigation() {
                       <div className="mini-sl" style={{ width: "55%" }}></div>
                     </div>
                   </div>
-                  <div className="mp-annot">Shared, however you work</div>
+                  <div className="mp-annot">Shared workspaces</div>
                 </div>
                 <p className="cap">
-                  One app, four ways to use it.{" "}
+                  Write in the same doc with others.{" "}
                   <a href="/product/features/shared-workspaces">See how sharing works →</a>
                 </p>
               </div>

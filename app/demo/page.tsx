@@ -13,11 +13,7 @@ export default function DemoPage() {
     <div className="features-frame">
       <section className="dv-hero">
         <div>
-          <h1 className="display">
-            Try TWO
-            <br />
-            <span>right here.</span>
-          </h1>
+          <h1 className="display">Live demo</h1>
         </div>
         <div className="dv-hero-r">
           <p>
@@ -36,8 +32,7 @@ export default function DemoPage() {
       </section>
 
       <PageCta
-        title="Like how it feels?"
-        subtitle="It's better with your own docs."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "See pricing", href: "/pricing" }}
         note="Free for 30 docs. No AI, nothing to set up."

@@ -49,11 +49,7 @@ export function ComparePage({ c }: { c: Competitor }) {
 
       <section className="cpx-section cpx-table-wrap">
         <div>
-          <h2 className="display">
-            Where they
-            <br />
-            differ.
-          </h2>
+          <h2 className="display">Feature comparison</h2>
           <p className="cpx-sub">
             Checked against both apps in {CHECKED}. Apps change, so <a href="/contact">tell us</a>{" "}
             if something&apos;s out of date.
@@ -93,8 +89,7 @@ export function ComparePage({ c }: { c: Competitor }) {
       </section>
 
       <PageCta
-        title="Try both."
-        subtitle="Keep what fits."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No card needed."

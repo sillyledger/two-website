@@ -17,7 +17,7 @@ const TEMPLATES: Template[] = [
     title: "Meeting notes",
     category: "Business",
     color: "#c98a5e",
-    desc: "Agenda, decisions, and action items, all in one structured doc.",
+    desc: "Agenda, decisions and action items.",
     slug: "meeting-notes",
     sections: ["Agenda", "Decisions made", "Action items"],
   },
@@ -33,7 +33,7 @@ const TEMPLATES: Template[] = [
     title: "Product brief",
     category: "Strategy",
     color: "#6ec39a",
-    desc: "Problem, users, goals, scope, and risk, in one tight doc.",
+    desc: "Problem, users, goals, scope and risk.",
     slug: "product-brief",
     sections: ["Problem statement", "Target users", "Goals"],
   },
@@ -41,7 +41,7 @@ const TEMPLATES: Template[] = [
     title: "Weekly review",
     category: "Personal",
     color: "#5b9bd6",
-    desc: "Wins, blockers, priorities, and metrics. Every week, sorted.",
+    desc: "Wins, blockers, priorities and metrics.",
     slug: "weekly-review",
     sections: ["Wins this week", "What didn't go well", "Next week priorities"],
   },
@@ -49,7 +49,7 @@ const TEMPLATES: Template[] = [
     title: "OKR tracker",
     category: "Strategy",
     color: "#6ec39a",
-    desc: "Three objectives, key results, and progress targets, all tracked.",
+    desc: "Three objectives with key results and targets.",
     slug: "okr-tracker",
     sections: ["Objective 1", "Objective 2", "Objective 3"],
   },
@@ -57,7 +57,7 @@ const TEMPLATES: Template[] = [
     title: "Competitor analysis",
     category: "Research",
     color: "#e0a44d",
-    desc: "Compare competitors side by side: strengths, weaknesses, and pricing at a glance.",
+    desc: "Strengths, weaknesses and pricing for each competitor.",
     slug: "competitor-analysis",
     sections: ["Overview", "Key takeaways", "Opportunities"],
   },
@@ -65,7 +65,7 @@ const TEMPLATES: Template[] = [
     title: "Podcast episode",
     category: "Creative",
     color: "#8f89e6",
-    desc: "Plan an episode end to end: outline, guest notes, and show notes ready to publish.",
+    desc: "Outline, guest notes and show notes.",
     slug: "podcast-episode",
     sections: ["Episode outline", "Guest bio", "Key questions to ask"],
   },
@@ -83,14 +83,10 @@ export function TemplatesClient() {
     <div className="features-frame">
       <section className="tq-hero">
         <div>
-          <h1 className="display">
-            Start faster.
-            <br />
-            <span>Write better.</span>
-          </h1>
+          <h1 className="display">Templates</h1>
         </div>
         <div className="tq-hero-r">
-          <p>Structured docs for the things you write most. Open any template in TWO and make it yours in seconds.</p>
+          <p>Ready-made docs you can open in TWO and fill in.</p>
           <p className="tq-fine">{TEMPLATES.length} templates · Free on every plan</p>
         </div>
       </section>
@@ -146,7 +142,7 @@ export function TemplatesClient() {
                 Blank
               </span>
               <span className="tq-title">Start from scratch</span>
-              <span className="tq-desc">An empty doc. Nothing to delete, nothing to set up.</span>
+              <span className="tq-desc">An empty doc.</span>
               <span className="tq-use">New doc →</span>
             </div>
           </a>
@@ -154,8 +150,7 @@ export function TemplatesClient() {
       </div>
 
       <PageCta
-        title="Pick a template."
-        subtitle="Start writing in seconds."
+        title="Use a template for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "How templates work", href: "/resources/help/getting-started/using-templates" }}
         note="Every template is free on every plan."

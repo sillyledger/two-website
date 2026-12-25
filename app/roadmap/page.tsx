@@ -13,7 +13,7 @@ const DEPLOYED: Card[] = [
   },
   {
     t: "Studio: Ideas and Canvas",
-    d: "A home for the thinking before a doc. Keep a list of ideas, and work them out on an open canvas with docs, notes, images, shapes and color cards.",
+    d: "Keep a list of ideas, and work them out on a canvas with docs, notes, images, shapes and color cards.",
   },
   {
     t: "Turn into Doc",
@@ -27,18 +27,18 @@ const DEPLOYED: Card[] = [
 
 const IN_PROGRESS: Card[] = [
   { t: "Native iPad app", d: "A fully native iPad app, built on the same engine as the Mac app.", link: { label: "See the build ↑", href: "#ipad" } },
-  { t: "Onboarding flow", d: "A guided first-run experience so new users hit the ground running." },
-  { t: "Inline comments", d: "Highlight any text and leave a comment. Threaded feedback, built right into the doc." },
+  { t: "Onboarding flow", d: "A short guide for new users." },
+  { t: "Inline comments", d: "Select text and leave a comment on it." },
 ];
 
 const SOON: Card[] = [
   { t: "Native Mac app", d: "Built and tested. It launches in January 2027 as a direct download.", link: { label: "Details ↑", href: "#mac" }, launching: true },
-  { t: "Password-protected folders", d: "Lock sensitive folders behind a password for an extra layer of privacy." },
-  { t: "Doc panel improvements", d: "Refinements to the slide-in side panel: smoother open and close, better use of space." },
+  { t: "Password-protected folders", d: "Lock a folder with a password." },
+  { t: "Doc panel improvements", d: "A better layout for the side panel." },
 ];
 
 const HORIZON: Card[] = [
-  { t: "Offline-first", d: "Full functionality without an internet connection, always." },
+  { t: "Offline-first", d: "Use TWO without an internet connection." },
 ];
 
 type MacStatus = "done" | "progress" | "next";
@@ -50,7 +50,7 @@ const MAC: MacMilestone[] = [
   { t: "Sign in and sync", s: "done", d: "Log in with your TWO account. Everything you wrote on the web is already there.", i: ["Email and password login", "Password reset", "Synced with the web app", "Log out"] },
   { t: "The editor", s: "done", d: "Headings, lists, tables, images and code, in a fully native editor.", i: ["Headings, lists and task lists", "Tables, images and code blocks", "Markdown shortcuts", "Autosave and version history"] },
   { t: "Home and navigation", s: "done", d: "The sidebar, your recent docs and quick search.", i: ["Sidebar with favorites", "Recent docs on Home", "Quick search with ⌘K", "Grid and list views"] },
-  { t: "Tabs and Split View", s: "done", d: "Two docs, one screen. The reason TWO exists.", i: ["Docs open as tabs", "Two docs side by side", "Drag the divider to resize", "Picks up where you left off"] },
+  { t: "Tabs and Split View", s: "done", d: "Two docs side by side, and tabs for the rest.", i: ["Docs open as tabs", "Two docs side by side", "Drag the divider to resize", "Picks up where you left off"] },
   { t: "Folders and Library", s: "done", d: "Nested folders, pinned favorites and one place to see everything.", i: ["Folders and subfolders", "Pinned favorites", "Folder colors that match everywhere", "Library"] },
   { t: "Notes", s: "done", d: "Quick notes, sorted into nested categories.", i: ["Grid or list of notes", "Nested categories", "Export as Markdown or PDF", "Open a note in Split View"] },
   { t: "Planner and Activity", s: "done", d: "Tasks tied to your docs, and a feed of what changed.", i: ["Tasks linked to docs", "Today, Upcoming and Overdue", "Board and list view", "Activity by day"] },
@@ -129,14 +129,10 @@ export default function Roadmap() {
       {/* ============ HERO ============ */}
       <section className="rmh-hero">
         <div>
-          <h1 className="display">
-            What we&apos;re
-            <br />
-            building.
-          </h1>
+          <h1 className="display">Roadmap</h1>
         </div>
         <div className="rmh-intro">
-          <p>A live look at what&apos;s deployed, what&apos;s in progress, and what&apos;s coming next.</p>
+          <p>What&apos;s done, what&apos;s in progress and what&apos;s coming next.</p>
           <div className="rmh-links">
             <a href="https://point7.be/roadmap/two-docs/changelog" target="_blank" rel="noopener noreferrer">
               Read the changelog ↗
@@ -172,11 +168,7 @@ export default function Roadmap() {
       {/* ============ MAC ANNOUNCEMENT ============ */}
       <section className="rma" id="mac" aria-labelledby="rma-h">
         <div className="rma-left">
-          <h2 className="display rma-h" id="rma-h">
-            The Mac app
-            <br />
-            is ready.
-          </h2>
+          <h2 className="display rma-h" id="rma-h">Mac app</h2>
           <p className="rma-lede">Every milestone is built and tested. We are wrapping up the release, and it launches in January 2027 as a direct download.</p>
           <p className="rma-upd">Updated {MAC_UPDATED}</p>
         </div>
@@ -204,11 +196,7 @@ export default function Roadmap() {
       {/* ============ iPAD BUILD ============ */}
       <section className="rmm" id="ipad" aria-labelledby="rmm-h">
         <div className="rmm-left">
-          <h2 className="display rmm-h" id="rmm-h">
-            Next up,
-            <br />
-            the iPad app.
-          </h2>
+          <h2 className="display rmm-h" id="rmm-h">iPad app</h2>
           <p className="rmm-lede">Fully native, built on the same engine as the Mac app. Draft on iPad, finish on Mac, everything in sync.</p>
           <div className="rmm-prog">
             <div className="rmm-count">

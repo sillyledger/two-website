@@ -7,10 +7,10 @@ export const metadata: Metadata = {
 };
 
 const USES = [
-  { t: "Client proposals", d: "Draft with the call notes open beside it. Export a clean PDF when it's ready to send." },
+  { t: "Client proposals", d: "Write with your call notes open beside the proposal, then export it as a PDF." },
   { t: "Plans and strategy", d: "A product brief, a quarterly plan, a weekly review. Start from a template or a blank page." },
   { t: "Writing and newsletters", d: "Keep post ideas in Ideas, turn the good ones into docs, and mark them published." },
-  { t: "The small stuff", d: "Meeting notes, client details and quick lists live in Notes, sorted into nested categories." },
+  { t: "Quick notes", d: "Meeting notes, client details and quick lists live in Notes, sorted into nested categories." },
 ];
 
 const IN_TWO = [
@@ -43,14 +43,9 @@ export default function ForSoloPage() {
   return (
     <div className="features-frame">
       <section className="slx-hero">
-        <h1 className="display">
-          One person.
-          <br />
-          <span>Two docs open.</span>
-        </h1>
+        <h1 className="display">TWO for solo work</h1>
         <p className="slx-intro">
-          Proposals, client notes, plans and drafts in one calm place. Write in one doc with the other open beside
-          it. No AI, no team admin, never priced per seat.
+          Write proposals, client notes and plans, with a second doc open beside the one you&apos;re writing.
         </p>
         <div className="slx-ctas">
           <a className="slx-btn solid" href="https://app.two.so/signup">Start for free</a>
@@ -67,11 +62,7 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <h2 className="display">
-            One person.
-            <br />
-            Many hats.
-          </h2>
+          <h2 className="display">What people use it for</h2>
         </div>
         <div className="slx-uses">
           {USES.map((u) => (
@@ -85,12 +76,8 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <h2 className="display">
-            It won&apos;t run
-            <br />
-            your business.
-          </h2>
-          <p className="slx-sub">TWO is where the thinking and the writing happen. Use the tools built for the rest.</p>
+          <h2 className="display">What TWO does and doesn&apos;t do</h2>
+          <p className="slx-sub">TWO is for writing and planning. You&apos;ll need other tools for the rest.</p>
         </div>
         <div className="slx-yn-cols">
           <div>
@@ -116,11 +103,7 @@ export default function ForSoloPage() {
 
       <section className="slx-section slx-two">
         <div>
-          <h2 className="display">
-            Fair price.
-            <br />
-            No seat count.
-          </h2>
+          <h2 className="display">Plans and details</h2>
         </div>
         <div className="slx-specs">
           {SPECS.map((s) => (
@@ -133,8 +116,7 @@ export default function ForSoloPage() {
       </section>
 
       <PageCta
-        title="Do the work."
-        subtitle="Skip the setup."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No card needed."

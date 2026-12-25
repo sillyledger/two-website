@@ -66,11 +66,7 @@ export function ReportBugClient() {
     <div className="features-frame">
       <section className="rbx-hero">
         <div>
-          <h1 className="display">
-            Help us fix it fast.
-            <br />
-            <span>Tell us what broke.</span>
-          </h1>
+          <h1 className="display">Report a bug</h1>
         </div>
         <p className="rbx-intro">
           Pick what this is about. We&apos;ll show you exactly what to include so we can sort it out quicker.

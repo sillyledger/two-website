@@ -94,7 +94,7 @@ export function CanvasDemo() {
     <section className="crx-demo">
       <div className="crx-demo-grid">
         <div className="crx-demo-side">
-          <h2 className="display crx-h">Pin it all down.</h2>
+          <h2 className="display crx-h">Try a canvas</h2>
           <p className="crx-demo-sub">Add things to the board. Tap a color card to change it and copy its hex.</p>
           <div className="crx-tools">
             {TOOLS.map((t) => (

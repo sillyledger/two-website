@@ -10,11 +10,7 @@ export default function CompareIndexPage() {
   return (
     <div className="features-frame">
       <section className="cpx-hero">
-        <h1 className="display">
-          TWO, compared.
-          <br />
-          <span>Honestly.</span>
-        </h1>
+        <h1 className="display">Compare TWO with other apps</h1>
         <p className="cpx-intro">
           Each comparison says when the other app is the better pick, and when TWO is. Checked against every app in{" "}
           {CHECKED}.
@@ -34,8 +30,7 @@ export default function CompareIndexPage() {
       </section>
 
       <PageCta
-        title="Try it yourself."
-        subtitle="It's free to start."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No card needed."

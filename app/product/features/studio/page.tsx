@@ -45,12 +45,11 @@ export default function StudioFeaturePage() {
         </div>
         <div className="sd-hero-grid">
           <div>
-            <h1 className="display">For the thinking<br />that isn&apos;t a doc yet.</h1>
+            <h1 className="display">Studio: Ideas and Canvas</h1>
           </div>
           <div>
             <p className="sd-lead">
-              Docs are for finished thinking. Studio holds everything before that: a list of ideas you might write,
-              and open canvases to work them out. When an idea is ready, it becomes a doc in one click.
+              Studio has a list of ideas you might write and canvases to work them out. You can turn any idea into a doc in one click.
             </p>
             <div className="sd-btns">
               <a href="https://app.two.so/signup" className="sd-btn solid">Try Studio free</a>
@@ -153,11 +152,10 @@ export default function StudioFeaturePage() {
       {/* ============ IDEAS ============ */}
       <section className="sd-split">
         <div>
-          <h2 className="display">A list of what you<br />might write next.</h2>
+          <h2 className="display">Ideas</h2>
           <p className="sd-body">
             Give each idea a type, a status and the place it will live, like your blog or your newsletter. Sort it as
-            a list or group it on a board. It is deliberately simple: a place to keep ideas from getting lost, not a
-            content calendar.
+            a list or group it on a board. It has no calendar or scheduling.
           </p>
         </div>
         <div className="sd-panel">
@@ -195,7 +193,7 @@ export default function StudioFeaturePage() {
           </div>
         </div>
         <div>
-          <h2 className="display">When it&apos;s ready,<br />it becomes a doc.</h2>
+          <h2 className="display">Turn an idea into a doc</h2>
           <p className="sd-body">
             One click creates a real doc from any idea and moves it to In progress. The two stay linked: rename the
             doc and the idea updates, rename the idea and the open doc updates too, live.
@@ -218,7 +216,7 @@ export default function StudioFeaturePage() {
 
       {/* ============ DOCS / NOTES / STUDIO ============ */}
       <section className="sd-section">
-        <h2 className="display">Three places, three jobs.</h2>
+        <h2 className="display">Docs, Notes and Studio compared</h2>
         <div className="sd-table-wrap">
           <div className="sd-table">
             <div className="sd-cell"></div>
@@ -251,8 +249,7 @@ export default function StudioFeaturePage() {
 
       {/* ============ CTA ============ */}
       <PageCta
-        title="Start with an idea."
-        subtitle="Finish with a doc."
+        title="Try Studio for free"
         primary={{ label: "Try Studio free", href: "https://app.two.so/signup" }}
         secondary={{ label: "All features", href: "/product/features" }}
       />

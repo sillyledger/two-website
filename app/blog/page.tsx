@@ -19,13 +19,9 @@ export default async function BlogPage() {
     <div className="features-frame">
       <section className="bx-hero">
         <div>
-          <h1 className="display">
-            Notes on writing.
-            <br />
-            <span>And building TWO.</span>
-          </h1>
+          <h1 className="display">Blog</h1>
         </div>
-        <p className="bx-hero-p">Ideas on writing, focus, and the tools we use to think. New posts every few weeks.</p>
+        <p className="bx-hero-p">Posts about writing and about TWO. New posts every few weeks.</p>
       </section>
 
       {posts.length === 0 ? (
@@ -35,8 +31,7 @@ export default async function BlogPage() {
       )}
 
       <PageCta
-        title="Done reading?"
-        subtitle="Write your own."
+        title="Start writing for free"
         primary={{ label: 'Start writing free', href: 'https://app.two.so/signup' }}
         secondary={{ label: 'See how it works', href: '/demo' }}
         note="Free for 30 docs. No AI, nothing to set up."

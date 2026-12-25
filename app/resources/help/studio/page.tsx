@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 const ARTICLES: { title: string; desc: string; href: string }[] = [
   {
     title: "Canvas",
-    desc: "An infinite pan-and-zoom surface for freeform thinking.",
+    desc: "A board for docs, notes, images and shapes.",
     href: "/resources/help/studio/canvas",
   },
 ];
@@ -20,8 +20,8 @@ export default function StudioCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <h1 className="display">Freeform thinking in TWO.</h1>
-        <p>Canvas: an open board to pin, sketch, and connect ideas.</p>
+        <h1 className="display">Studio</h1>
+        <p>How to use Canvas.</p>
       </section>
 
       <div className="hcat-list">

@@ -117,7 +117,7 @@ export function PricingClient() {
   return (
     <div className="hero-frame">
       <section className="pp-hero">
-        <h1 className="display">One price. Never per seat.</h1>
+        <h1 className="display">Pricing</h1>
         <p className="pp-sub">
           Start free and stay free as long as you like. Upgrade when you need more room, or pay once and keep Pro for
           life.
@@ -135,7 +135,7 @@ export function PricingClient() {
             <div className="pp-card-head">
               <p className="pp-name">Free</p>
             </div>
-            <p className="pp-tagline">For trying TWO properly.</p>
+            <p className="pp-tagline">For up to 30 docs.</p>
           </div>
           <p className="pp-price">
             <span className="display">$0</span>
@@ -156,7 +156,7 @@ export function PricingClient() {
               <p className="pp-name">Founding Member</p>
               <span className="pp-badge pro">Pay once</span>
             </div>
-            <p className="pp-tagline">For backing TWO early.</p>
+            <p className="pp-tagline">Pay once, no subscription.</p>
           </div>
           <p className="pp-price">
             <span className="display">$99</span>
@@ -177,7 +177,7 @@ export function PricingClient() {
               <p className="pp-name">Pro</p>
               <span className="pp-badge pfx-neutral">14 days free</span>
             </div>
-            <p className="pp-tagline">For writing every day.</p>
+            <p className="pp-tagline">For more than 30 docs.</p>
           </div>
           <p className="pp-price">
             <span className="display">{yearly ? "$5" : "$6"}</span>
@@ -199,7 +199,7 @@ export function PricingClient() {
             <p className="pp-name">Team</p>
             <span className="pp-badge pfx-neutral">Coming soon</span>
           </div>
-          <p className="pp-tagline">For small teams writing together.</p>
+          <p className="pp-tagline">For up to 10 people.</p>
           <p className="pp-price pfx-team-price">
             <span className="display">$10</span>
             <span className="pp-per">a month, flat</span>
@@ -217,7 +217,7 @@ export function PricingClient() {
       <p className="pp-fineprint">No credit card for the trial. When it ends, you move to Free and keep everything you wrote.</p>
 
       <section className="pp-section">
-        <h2 className="display">Compare every plan.</h2>
+        <h2 className="display">Compare plans</h2>
         <div className="pp-table-wrap">
           <div className="pp-table">
             <div className="pp-tr head">
@@ -247,7 +247,7 @@ export function PricingClient() {
       </section>
 
       <section className="pp-section">
-        <h2 className="display">Things people ask.</h2>
+        <h2 className="display">Questions about pricing</h2>
         <div className="pp-faq">
           {FAQS.map((item) => (
             <div key={item.q}>
@@ -262,8 +262,7 @@ export function PricingClient() {
       </section>
 
       <PageCta
-        title="Two docs."
-        subtitle="One screen."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         note="Free to start. No card needed."
       />

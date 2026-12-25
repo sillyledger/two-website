@@ -8,7 +8,7 @@ export function Footer() {
               <img src="/logo-two.svg" alt="" width={28} height={28} />
               <span className="footer-logo-text">TWO</span>
             </div>
-            <p className="footer-tagline">A better place to think and write.</p>
+            <p className="footer-tagline">A docs editor with split view.</p>
           </div>
 
           <div className="footer-cols">

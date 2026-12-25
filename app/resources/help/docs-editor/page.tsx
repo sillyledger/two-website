@@ -40,7 +40,7 @@ export default function DocsEditorCategoryPage() {
       </div>
 
       <section className="hcat-header">
-        <h1 className="display">Writing and formatting in TWO.</h1>
+        <h1 className="display">Docs and editor</h1>
         <p>Everything about the editor: headers, links, code blocks, and more.</p>
       </section>
 

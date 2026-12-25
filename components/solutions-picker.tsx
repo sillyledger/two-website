@@ -17,14 +17,13 @@ const ICON_PROPS = {
   "aria-hidden": true,
 };
 
-const PAGES: { k: Key; href: string; title: string; h1: string; h2: string; desc: string; tags: string[]; go: string; icon: ReactNode }[] = [
+const PAGES: { k: Key; href: string; title: string; h1: string; desc: string; tags: string[]; go: string; icon: ReactNode }[] = [
   {
     k: "writers",
     href: "/solutions/writers",
     title: "For Writers and Bloggers",
-    h1: "Write here.",
-    h2: "Research there.",
-    desc: "A calm editor for posts, essays and newsletters, with your notes open beside the draft.",
+    h1: "Notes beside the draft",
+    desc: "Write posts, essays and newsletters with your notes open beside the draft.",
     tags: ["Split view", "Ideas pipeline", "Markdown export"],
     go: "See the writing page",
     icon: (
@@ -37,8 +36,7 @@ const PAGES: { k: Key; href: string; title: string; h1: string; h2: string; desc
     k: "creatives",
     href: "/solutions/creatives",
     title: "For Creatives",
-    h1: "Moodboard first.",
-    h2: "Then the words.",
+    h1: "Canvas and briefs",
     desc: "Collect images, colors and references on a canvas, then write the brief from it.",
     tags: ["Canvas", "Color cards", "Ideas"],
     go: "See the creatives page",
@@ -55,9 +53,8 @@ const PAGES: { k: Key; href: string; title: string; h1: string; h2: string; desc
     k: "solo",
     href: "/solutions/solo",
     title: "For Solo Operators",
-    h1: "One person.",
-    h2: "Two docs open.",
-    desc: "Proposals, client notes and plans in one calm place, from first idea to the PDF you send.",
+    h1: "Proposals and plans",
+    desc: "Write proposals, client notes and plans, and export them as PDF.",
     tags: ["Planner", "Templates", "PDF export"],
     go: "See the solo page",
     icon: (
@@ -71,9 +68,8 @@ const PAGES: { k: Key; href: string; title: string; h1: string; h2: string; desc
     k: "teams",
     href: "/solutions/teams",
     title: "For Small Teams",
-    h1: "A small team.",
-    h2: "No admin needed.",
-    desc: "A shared workspace for you plus 2 people on Pro, up to 10 when Team arrives.",
+    h1: "Shared docs",
+    desc: "A shared workspace for you and 2 other people on Pro. Up to 10 with Team, coming soon.",
     tags: ["Live editing", "Roles", "Flat price"],
     go: "See the teams page",
     icon: (
@@ -187,8 +183,6 @@ export function SolutionsPicker() {
               <span className="six-t">{p.title}</span>
               <span className="six-h">
                 {p.h1}
-                <br />
-                <span>{p.h2}</span>
               </span>
               <span className="six-d">{p.desc}</span>
               <span className="six-tags">

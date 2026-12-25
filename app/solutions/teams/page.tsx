@@ -8,11 +8,11 @@ export const metadata: Metadata = {
 
 const FEATURES = [
   { t: "Write together, live", d: "Two people in one doc, edits showing up as they type." },
-  { t: "See who's there", d: "See who else has a doc open before you start rewriting it." },
-  { t: "Roles that fit", d: "Editor, Commenter or Viewer. Only the owner sends invites." },
-  { t: "Know what changed", d: "Activity shows which docs changed and who edited them last." },
-  { t: "Go back in time", d: "Version history keeps 30 days on Pro, so nothing is lost for good." },
-  { t: "Send it out", d: "Export any doc as a clean PDF or Markdown for people outside the team." },
+  { t: "See who's in a doc", d: "See who else has the doc open." },
+  { t: "Roles", d: "Editor, Commenter or Viewer. Only the owner sends invites." },
+  { t: "Activity", d: "Activity shows which docs changed and who edited them last." },
+  { t: "Version history", d: "Restore any version from the last 30 days on Pro." },
+  { t: "Export", d: "Export any doc as PDF or Markdown." },
 ];
 
 const PRIVATE_DOCS = ["Q4 plan", "Journal", "Pricing ideas", "Reading list"];
@@ -42,11 +42,7 @@ export default function ForTeamsPage() {
   return (
     <div className="features-frame">
       <section className="tmx-hero">
-        <h1 className="display">
-          A small team.
-          <br />
-          <span>No admin needed.</span>
-        </h1>
+        <h1 className="display">TWO for small teams</h1>
         <p className="tmx-intro">
           Open a shared workspace for a project, invite the people you write with, and edit the same doc live.
           Your own docs stay private. One flat price, never per seat.
@@ -64,11 +60,7 @@ export default function ForTeamsPage() {
 
       <section className="tmx-seats">
         <div>
-          <h2 className="display">
-            Add people.
-            <br />
-            The price stays.
-          </h2>
+          <h2 className="display">Price for your team</h2>
           <p className="tmx-sub">
             Try it: add teammates and see which plan fits. Within a plan, one more person never changes the bill.
           </p>
@@ -78,11 +70,7 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <h2 className="display">
-            Everything you
-            <br />
-            need. No more.
-          </h2>
+          <h2 className="display">What&apos;s included</h2>
         </div>
         <div className="tmx-feats">
           {FEATURES.map((f) => (
@@ -96,13 +84,9 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <h2 className="display">
-            Your desk.
-            <br />
-            The team table.
-          </h2>
+          <h2 className="display">Private and shared workspaces</h2>
           <p className="tmx-sub">
-            Shared workspaces sit next to your private one. Nothing moves across unless you put it there.
+            Shared workspaces are separate from your private one. People you invite can&apos;t see your private docs.
           </p>
         </div>
         <div className="tmx-wss">
@@ -136,11 +120,7 @@ export default function ForTeamsPage() {
 
       <section className="tmx-section tmx-two">
         <div>
-          <h2 className="display">
-            Flat price.
-            <br />
-            Clear limits.
-          </h2>
+          <h2 className="display">Plans and limits</h2>
         </div>
         <div className="tmx-specs">
           {SPECS.map((s) => (
@@ -153,8 +133,7 @@ export default function ForTeamsPage() {
       </section>
 
       <PageCta
-        title="Start with three."
-        subtitle="Grow to ten."
+        title="Try Pro free for 14 days"
         primary={{ label: "Try Pro free", href: "/pricing" }}
         secondary={{ label: "How sharing works", href: "/product/features/shared-workspaces" }}
         note="14 days free, no card needed."

@@ -5,8 +5,8 @@ import { Footer } from "@/components/footer";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "TWO — Write better. Think clearer.",
-  description: "Beautiful docs for individuals and small teams who live on Apple devices. Fast, focused, and nothing you don't need.",
+  title: "TWO: Docs editor with split view",
+  description: "TWO is a writing app with split view. Keep your draft on one side and your notes on the other. Free for 30 docs, no AI.",
   applicationName: "TWO",
 };
 

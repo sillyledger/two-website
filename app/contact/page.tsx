@@ -15,11 +15,7 @@ export default function ContactPage() {
   return (
     <div className="features-frame">
       <section className="cx-hero">
-        <h1 className="display">
-          Let&apos;s talk.
-          <br />
-          <span>We read everything.</span>
-        </h1>
+        <h1 className="display">Contact</h1>
       </section>
 
       <section className="cx-grid">
@@ -65,8 +61,7 @@ export default function ContactPage() {
       </section>
 
       <PageCta
-        title="New here?"
-        subtitle="Try TWO first."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No AI, nothing to set up."

@@ -20,11 +20,7 @@ export default function InstallPage() {
   return (
     <div className="features-frame">
       <section className="inx-hero">
-        <h1 className="display">
-          Install TWO.
-          <br />
-          <span>No App Store.</span>
-        </h1>
+        <h1 className="display">Install TWO as a web app</h1>
         <p className="inx-intro">
           TWO runs in your browser at app.two.so. Add it to your Mac&apos;s Dock or your iPad&apos;s Home Screen and
           it opens in its own window, like any other app.
@@ -52,11 +48,7 @@ export default function InstallPage() {
 
       <section className="inx-section inx-two">
         <div>
-          <h2 className="display">
-            Same TWO.
-            <br />
-            Its own window.
-          </h2>
+          <h2 className="display">Good to know</h2>
         </div>
         <div className="inx-specs">
           {SPECS.map((s) => (
@@ -69,8 +61,7 @@ export default function InstallPage() {
       </section>
 
       <PageCta
-        title="Try it first."
-        subtitle="Install it later."
+        title="Start writing for free"
         primary={{ label: "Sign up free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Log in", href: "https://app.two.so/login" }}
         note="Free plan. No card needed."

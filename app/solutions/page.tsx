@@ -19,14 +19,9 @@ export default function SolutionsPage() {
   return (
     <div className="features-frame">
       <section className="six-hero">
-        <h1 className="display">
-          One editor.
-          <br />
-          <span>Four ways in.</span>
-        </h1>
+        <h1 className="display">Who TWO is for</h1>
         <p className="six-intro">
-          TWO is the same calm, AI-free editor for everyone. Each page below shows it from one angle. Pick the one
-          closest to how you work, or let us pick.
+          See how writers, creatives, solo workers and small teams use TWO.
         </p>
       </section>
 
@@ -34,11 +29,7 @@ export default function SolutionsPage() {
 
       <section className="six-section six-two">
         <div>
-          <h2 className="display">
-            Pick any one.
-            <br />
-            Same calm editor.
-          </h2>
+          <h2 className="display">What every plan has in common</h2>
         </div>
         <div className="six-specs">
           {SPECS.map((s) => (
@@ -51,8 +42,7 @@ export default function SolutionsPage() {
       </section>
 
       <PageCta
-        title="Still not sure?"
-        subtitle="Try it free."
+        title="Start writing for free"
         primary={{ label: "Start for free", href: "https://app.two.so/signup" }}
         secondary={{ label: "Try the demo", href: "/demo" }}
         note="Free for 30 docs. No card needed."

@@ -17,11 +17,7 @@ export default function Invite() {
   return (
     <div className="features-frame">
       <section className="ifx-hero">
-        <h1 className="display">
-          The beta is full.
-          <br />
-          <span>Thank you.</span>
-        </h1>
+        <h1 className="display">The founding beta is full</h1>
         <p className="ifx-intro">
           Every free founding-beta spot is taken, so we&apos;re not adding anyone new. If you already joined, nothing
           changes for you. You can still use TWO today, free or for life.
@@ -73,8 +69,7 @@ export default function Invite() {
       </section>
 
       <PageCta
-        title="Two docs."
-        subtitle="One screen."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "See pricing", href: "/pricing" }}
         note="Free to start. No card needed."

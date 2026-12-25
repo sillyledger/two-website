@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const STEPS = [
   { n: "01", t: "Write anywhere", d: "In your browser, on your Mac or on your iPad." },
   { n: "02", t: "It saves as you type", d: "There is no save button. Every change is stored the moment you make it." },
-  { n: "03", t: "Shows up everywhere", d: "Any other window or device with the doc open updates live." },
+  { n: "03", t: "Other devices update", d: "Any other window or device with the doc open updates live." },
 ];
 
 const SPECS = [
@@ -32,14 +32,9 @@ export default function LiveSyncPage() {
           <span>/</span>
           <span className="cur">Live sync</span>
         </div>
-        <h1 className="display">
-          Every device.
-          <br />
-          <span>Always current.</span>
-        </h1>
+        <h1 className="display">Live sync</h1>
         <p>
-          Write in your browser, pick it up on your iPad. Every edit saves as you type and shows up wherever TWO is
-          open. No save button, no waiting.
+          Every edit saves as you type and shows up on every device where TWO is open.
         </p>
       </section>
 
@@ -62,11 +57,7 @@ export default function LiveSyncPage() {
 
       <section className="lsx-section lsx-glance">
         <div>
-          <h2 className="display">
-            One version.
-            <br />
-            Always the latest.
-          </h2>
+          <h2 className="display">Live sync details</h2>
         </div>
         <div className="lsx-specs">
           {SPECS.map((s) => (
@@ -79,8 +70,7 @@ export default function LiveSyncPage() {
       </section>
 
       <PageCta
-        title="Open two screens."
-        subtitle="Watch it happen."
+        title="Start writing for free"
         primary={{ label: "Start writing free", href: "https://app.two.so/signup" }}
         secondary={{ label: "All features", href: "/product/features" }}
       />

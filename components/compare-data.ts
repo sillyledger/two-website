@@ -27,14 +27,14 @@ export const COMPETITORS: Competitor[] = [
   {
     slug: "notion",
     name: "Notion",
-    intro: "Notion is an all-in-one workspace with databases, wikis and AI. TWO is only the writing part, done calmly.",
+    intro: "Notion is an all-in-one workspace with databases, wikis and AI. TWO is only for writing docs.",
     them: [
       "You need databases, wikis and project tracking in one place",
       "A large team shares one workspace",
       "You want AI built into your docs",
     ],
     us: [
-      "You mostly write, and want nothing else in the way",
+      "You mostly write and don't need databases",
       "You want two docs side by side in one window",
       "You want a flat price that never counts seats",
     ],
@@ -53,7 +53,7 @@ export const COMPETITORS: Competitor[] = [
   {
     slug: "apple-notes",
     name: "Apple Notes",
-    intro: "Apple Notes is free, fast and already on your iPhone. TWO is for when a note turns into a document.",
+    intro: "Apple Notes is free, fast and already on your iPhone. TWO is for longer documents.",
     them: [
       "You want quick notes on your iPhone, free with your Apple ID",
       "You need handwriting, scanning or audio notes",
